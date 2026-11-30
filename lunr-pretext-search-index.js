@@ -11422,9 +11422,9 @@ var ptx_lunr_docs = [
   "body": "  Consider the following diagram        Show that and use this to show that       Substitute the result from part (a) into to obtain  which is the integration by parts formula applied to this definite integral.    "
 },
 {
-  "id": "SECTIONCavalierisMethod",
+  "id": "SECTIONIntegrationPrecursors",
   "level": "1",
-  "url": "SECTIONCavalierisMethod.html",
+  "url": "SECTIONIntegrationPrecursors.html",
   "type": "Section",
   "number": "20.1",
   "title": "Historical Precursors of Definite Integration",
@@ -11433,7 +11433,7 @@ var ptx_lunr_docs = [
 {
   "id": "SUBSECTIONCalcInAntiquity-4",
   "level": "2",
-  "url": "SECTIONCavalierisMethod.html#SUBSECTIONCalcInAntiquity-4",
+  "url": "SECTIONIntegrationPrecursors.html#SUBSECTIONCalcInAntiquity-4",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -11442,7 +11442,7 @@ var ptx_lunr_docs = [
 {
   "id": "SUBSECTIONCalcInAntiquity-5",
   "level": "2",
-  "url": "SECTIONCavalierisMethod.html#SUBSECTIONCalcInAntiquity-5",
+  "url": "SECTIONIntegrationPrecursors.html#SUBSECTIONCalcInAntiquity-5",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -11451,7 +11451,7 @@ var ptx_lunr_docs = [
 {
   "id": "SUBSECTIONCalcInAntiquity-6",
   "level": "2",
-  "url": "SECTIONCavalierisMethod.html#SUBSECTIONCalcInAntiquity-6",
+  "url": "SECTIONIntegrationPrecursors.html#SUBSECTIONCalcInAntiquity-6",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -11460,7 +11460,7 @@ var ptx_lunr_docs = [
 {
   "id": "FIGUREDeathOfArchimedes",
   "level": "2",
-  "url": "SECTIONCavalierisMethod.html#FIGUREDeathOfArchimedes",
+  "url": "SECTIONIntegrationPrecursors.html#FIGUREDeathOfArchimedes",
   "type": "Figure",
   "number": "20.1.1.1",
   "title": "",
@@ -11469,7 +11469,7 @@ var ptx_lunr_docs = [
 {
   "id": "PROBLEMArchimTomb",
   "level": "2",
-  "url": "SECTIONCavalierisMethod.html#PROBLEMArchimTomb",
+  "url": "SECTIONIntegrationPrecursors.html#PROBLEMArchimTomb",
   "type": "Problem",
   "number": "20.1.1.2",
   "title": "The Volume and Surface Area of a Sphere.",
@@ -11478,34 +11478,34 @@ var ptx_lunr_docs = [
 {
   "id": "PROBLEMArchimSpiral",
   "level": "2",
-  "url": "SECTIONCavalierisMethod.html#PROBLEMArchimSpiral",
+  "url": "SECTIONIntegrationPrecursors.html#PROBLEMArchimSpiral",
   "type": "Problem",
   "number": "20.1.1.4",
   "title": "The Area of an Archimedean Spiral.",
   "body": " The Area of an Archimedean Spiral   Archimedes showed that the area bounded by the first loop of a spiral and it initial line is equal to that of the first circle (see )   The shaded region has an area equal to of the area of the disk.   A circle on the xy plane with its center at the origin. A spiral is inscribed, starting at the origin and passing through the quadrants in order, ending when it reaches the point on the circle which is directly to the right of the origin. The area enclosed by the spiral and the positive x axis is labeled S.    Use Archimedes result to show that the area of the region is .    Recall from that the equation of an Archimedean Spiral in polar coordinates is: where is a constant. What is its equation in Cartesian coordinates?   "
 },
 {
-  "id": "SECTIONCavalierisMethod-3-2",
+  "id": "SECTIONIntegrationPrecursors-3-2",
   "level": "2",
-  "url": "SECTIONCavalierisMethod.html#SECTIONCavalierisMethod-3-2",
+  "url": "SECTIONIntegrationPrecursors.html#SECTIONIntegrationPrecursors-3-2",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
   "body": "Method of Exhaustion Archimedes Method "
 },
 {
-  "id": "SECTIONCavalierisMethod-3-3",
+  "id": "SECTIONIntegrationPrecursors-3-3",
   "level": "2",
-  "url": "SECTIONCavalierisMethod.html#SECTIONCavalierisMethod-3-3",
+  "url": "SECTIONIntegrationPrecursors.html#SECTIONIntegrationPrecursors-3-3",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
   "body": "Method "
 },
 {
-  "id": "SECTIONCavalierisMethod-3-5",
+  "id": "SECTIONIntegrationPrecursors-3-5",
   "level": "2",
-  "url": "SECTIONCavalierisMethod.html#SECTIONCavalierisMethod-3-5",
+  "url": "SECTIONIntegrationPrecursors.html#SECTIONIntegrationPrecursors-3-5",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -11514,7 +11514,7 @@ var ptx_lunr_docs = [
 {
   "id": "LawLever",
   "level": "2",
-  "url": "SECTIONCavalierisMethod.html#LawLever",
+  "url": "SECTIONIntegrationPrecursors.html#LawLever",
   "type": "Theorem",
   "number": "20.1.2.1",
   "title": "The Law of the Lever.",
@@ -11523,7 +11523,7 @@ var ptx_lunr_docs = [
 {
   "id": "FIGURELeverLaw1",
   "level": "2",
-  "url": "SECTIONCavalierisMethod.html#FIGURELeverLaw1",
+  "url": "SECTIONIntegrationPrecursors.html#FIGURELeverLaw1",
   "type": "Figure",
   "number": "20.1.2.2",
   "title": "",
@@ -11532,7 +11532,7 @@ var ptx_lunr_docs = [
 {
   "id": "EXAMPLEArchQuadParab",
   "level": "2",
-  "url": "SECTIONCavalierisMethod.html#EXAMPLEArchQuadParab",
+  "url": "SECTIONIntegrationPrecursors.html#EXAMPLEArchQuadParab",
   "type": "Example",
   "number": "20.1.2.3",
   "title": "",
@@ -11541,7 +11541,7 @@ var ptx_lunr_docs = [
 {
   "id": "PROBLEMParabArchMeth",
   "level": "2",
-  "url": "SECTIONCavalierisMethod.html#PROBLEMParabArchMeth",
+  "url": "SECTIONIntegrationPrecursors.html#PROBLEMParabArchMeth",
   "type": "Problem",
   "number": "20.1.2.7",
   "title": "",
@@ -11550,16 +11550,16 @@ var ptx_lunr_docs = [
 {
   "id": "PROBLEMParabArchMeth2",
   "level": "2",
-  "url": "SECTIONCavalierisMethod.html#PROBLEMParabArchMeth2",
+  "url": "SECTIONIntegrationPrecursors.html#PROBLEMParabArchMeth2",
   "type": "Problem",
   "number": "20.1.2.8",
   "title": "",
   "body": " Use the final result in to show that the area of is given by .  "
 },
 {
-  "id": "SECTIONCavalierisMethod-3-14",
+  "id": "SECTIONIntegrationPrecursors-3-14",
   "level": "2",
-  "url": "SECTIONCavalierisMethod.html#SECTIONCavalierisMethod-3-14",
+  "url": "SECTIONIntegrationPrecursors.html#SECTIONIntegrationPrecursors-3-14",
   "type": "Problem",
   "number": "20.1.2.9",
   "title": "",
@@ -11572,7 +11572,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "20.2",
   "title": "Bonaventura Cavalieri and Indivisibles",
-  "body": " Bonaventura Cavalieri and Indivisibles  During the Italian Renaissance some mathematicians used what they called indivisibles as a tool for mathematical investigation, possibly as a result of the rediscovery of many classical Greek works after the fall of Constantinople in 1453 AD. Galileo is probably the best known such mathematician today, but work of his younger colleagues, Bonaventura Cavalieri and Evangelista Torricelli, were foundational as well. Both of these men were deeply influenced by the work and ideas of Galileo.  Cavalieri only met Galileo once but Torricelli lived with and assisted Galileo during the final months of his life. However Cavalieri and Galileo exchanged a long correspondence over many years. We will look closely at Cavalieri s ideas here, and return to Torricelli s in section .   Historical Context  The concept of an indivisible was vehemently opposed by the Catholic Church on religious grounds that are quite fascinating. Unfortunately, since our topic is mathematics, not religion discussing them here would take us too far afield.  They are discussed in detail in the book, Infinitesimal , by Amir Alexander, (2014).     Bonaventura Cavalieri (1598 1647) was a Jesuat monk  who studied mathematics at the University of Pisa under the tutelage of Benedetto Antonio Castelli . It was Castelli who introduced Cavalieri to Galileo s methods.   Portrait of Bonaventura Cavalieri        Cavalieri s ideas were deep, fundamental, and direct precursors to the notion of a differential so it is worthwhile to learn a bit about them before we go on.  A testament to his accomplishments comes from none other than Galileo who wrote in support of Cavalieri s appointment to Chair of Mathematics at the University of Bologna    . . . few, if any, since~Archimedes, have delved as far and as deep into the science of geometry.    In simple terms Cavalieri said that we can compute the area of a planar region by summing up all of the lines that make up the region and similarly, we can compute the volume of a solid by summing up all of the planes that make it up. it is not entirely clear what he meant by all of the lines or all of the planes but he did say that    a line shall be composed of points as a necklace is of beads, an area composed of lines as a cloth woven of threads, and a solid composed of planes as a book of its pages    An example will be helpful.   Cavalieri s Principle  Cavalieri s Principle  Cavalieri began with the simple observation, seen in , that since a rectangle is composed of lines, the area of the rectangle is equal to the sum of all the lines that make it up.   Cavalieri asserted that the area of the rectangle is composed of (infinitely many) horizontal lines. We have only drawn finitely many in this figure and we have separated the lines so they can be seen.      He was careful not to say that the area of the rectangle is equal to the sum of the areas of the lines . He knew, as we do, that this would be problematic since line segments do not have an area. Instead, like Newton and Leibniz later, he simply acknowledged that he did not have a comprehensive theory supporting his claims and proceeded as if line segments do have area.  If we accept this premise then it seems reasonable that any other shape we can create using the same lines will have the same area. For example the sketch below shows the parallelogram constructed from the same lines that make up the rectangle in . Clearly both have the same area.     Nor is it necessary for the shape to be regular in any sense. The following shapes will also have the same area as long as all the lines are the same.     The same idea can be used to compare volumes. For example the image below shows two pictures of the same deck of cards. Obviously the volumes of the stacks are the same since they are made of the same of cards.         Generalizing the ideas in slightly gives us Cavalieri s Principle .   Cavalieri s Principle    Cavalieri s Principle statement of If two solid figures are contained between two parallel planes and the corresponding cross sectional areas parallel to those two planes are all in the same proportion, say , then the proportion of the volumes of the two figures will also be .    For the deck of cards shown above the proportion, , is equal to one. If the cards had been cut in half before making the second stack then and the second stack would have half the volume of the first.  Cavalieri would eventually publish his results in a book titled  Geometria Indivisibilibus  . Of this Howard Eves In Great Moments in Mathematics Before 1650 said,   Cavalieri s treatise on the method of indivisibles is voluble and not clearly written, and it is not easy to learn from it precisely what Cavalieri meant by an indivisible .   It is likely that it is not easy to learn what Cavalieri meant because Cavalieri was himself unsure what an indivisible should be. Nevertheless the fundamental notion of an indivisible was picked up by Leibniz who transformed it into his Calculus Differentialis .   Circles and Ellipses  To see how Cavalieri used his principle we will find the area enclosed by an ellipse by comparing it to the known area of a related circle.  We begin with the graph of which is an ellipse. We then form the circle as shown below.     Solving equation for gives and solving equation for gives Thus the proportion of a typical cross section of both figures (see the red, vertical line in the figure) is Therefore by Cavalieri's Principle the ratio of the areas enclosed by the ellipse and the circle is also . That is Thus, since the area of the circle is ,   Notice that when the ellipse becomes a circle with radius equal to and our area formula recovers the area of the circle.     To display the power and usefulness of Cavalieri s Principle we will use it to find the formula for the volume of a sphere with radius .    Half of a sphere with radius .       A cylinder with radius with a cone removed.          Show that the red circle in has the same area as the red annulus in .      Show that the volume of the solid in is .    You will need a formula for the volume of the cylinder and a formula for the volume of the cone deleted from it.      Use Cavalieri s Principle to conclude that the volume of a sphere with radius is .      Drills   Cavalieri s Principle is normally stated, as we have stated it here, in terms of volumes of solids, but it is equally applicable to the areas of planar regions.  State Cavalieri s Principle for the area of planar regions.                      Explain how the following argument violates Cavalieri s Principle : If we extract all of the radii from a circle with radius and place them side-by-side we construct a rectangle of equal area whose height has length and whose width is the circumference of the circle, or . Thus the area of the rectangle is . But we know that the area of a circle with radius is . Thus by Cavalieri s Principle , or .                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           Cavalieri s approach was slightly more abstract than Archimedes in that he did not need to use of a balance beam not even and imaginary balance beam to compare sizes. He compared them geometrically. But to sum up his slices he still needed to make a comparison. Under Leibniz the process became even more abstract. Using his techniques we no longer need to resort to comparing objects. We can compute the sums directly by relating them to indefinite integrals (antiderivatives).  That tangents and areas should be related seems remarkable at first glance. The following example will shed some light on this relationship.   A Stone Arch Bridge   A Stone Arch Bridge      When we first encountered the catenary curve in we mentioned that masons had discovered mostly from centuries of experience by trial and error that domes and arches built in the form an inverted catenary were very stable. We d like to reach the same conclusion using Calculus.                       Consider one half of a stone arch bridge drawn below.        In the positive -axis points downward. As in we will focus on the forces at a generic point with coordinates .        The problem is to find a formula for the curve with the property that the vertical component of the tangential force at is equal to the weight of the bridge from to , and the horizontal force along the length of the bridge at is constant (denoted ) .   We let denote the weight density of the stone (per cross sectional area). If denotes the area of the section of the bridge between and then is the weight of the bridge at the point . We thus have the following representation of the forces at .              Thus the slope of  is equaling , so we get the differential equation   The problem here is that we don t know what is. However, a moment s thought tells us that we do know what the differential is. If we increase to , then we can see that         Thus, by differentiating the above equation we see that the arch should satisfy the differential equation .      Show that satisfies the above differential equation for any constants , .      Show that if and , then . Compare this to the equation of the catenary in part (d) of .      illustrates the importance of catenaries in engineering, for us the most important aspect is the observation that since allows us to relate integrals (antidifferentiation) to areas. This relationship was known to both Newton and Leibniz, as well as some of their predecessors and has been called the Fundamental Theorem of Calculus in modern times. We will explore this idea more carefully in the next section and develop a more precise and useful notation.  "
+  "body": " Bonaventura Cavalieri and Indivisibles  During the Italian Renaissance some mathematicians used what they called indivisibles as a tool for mathematical investigation, possibly as a result of the rediscovery of many classical Greek works after the fall of Constantinople in 1453 AD. Galileo is probably the best known such mathematician today, but work of his younger colleagues, Bonaventura Cavalieri and Evangelista Torricelli, were foundational as well. Both of these men were deeply influenced by the work and ideas of Galileo.  Cavalieri only met Galileo once but Torricelli lived with and assisted Galileo during the final months of his life. However Cavalieri and Galileo exchanged a long correspondence over many years. We will look closely at Cavalieri s ideas here, and return to Torricelli s in section .   Historical Context  The concept of an indivisible was vehemently opposed by the Catholic Church on religious grounds that are quite fascinating. Unfortunately, since our topic is mathematics, not religion discussing them here would take us too far afield.  They are discussed in detail in the book, Infinitesimal , by Amir Alexander, (2014).     Bonaventura Cavalieri (1598 1647) was a Jesuat monk  who studied mathematics at the University of Pisa under the tutelage of Benedetto Antonio Castelli . It was Castelli who introduced Cavalieri to Galileo s methods.   Portrait of Bonaventura Cavalieri        Cavalieri s ideas were deep, fundamental, and direct precursors to the notion of a differential so it is worthwhile to learn a bit about them before we go on.  A testament to his accomplishments comes from none other than Galileo who wrote in support of Cavalieri s appointment to Chair of Mathematics at the University of Bologna    . . . few, if any, since~Archimedes, have delved as far and as deep into the science of geometry.    In simple terms Cavalieri said that we can compute the area of a planar region by summing up all of the lines that make up the region and similarly, we can compute the volume of a solid by summing up all of the planes that make it up. it is not entirely clear what he meant by all of the lines or all of the planes but he did say that    a line shall be composed of points as a necklace is of beads, an area composed of lines as a cloth woven of threads, and a solid composed of planes as a book of its pages    An example will be helpful.   Cavalieri s Principle  Cavalieri s Principle  Cavalieri began with the simple observation, seen in , that since a rectangle is composed of lines, the area of the rectangle is equal to the sum of all the lines that make it up.   Cavalieri asserted that the area of the rectangle is composed of (infinitely many) horizontal lines. We have only drawn finitely many in this figure and we have separated the lines so they can be seen.      He was careful not to say that the area of the rectangle is equal to the sum of the areas of the lines . He knew, as we do, that this would be problematic since line segments do not have an area. Instead, like Newton and Leibniz later, he simply acknowledged that he did not have a comprehensive theory supporting his claims and proceeded as if line segments do have area.  If we accept this premise then it seems reasonable that any other shape we can create using the same lines will have the same area. For example the sketch below shows the parallelogram constructed from the same lines that make up the rectangle in . Clearly both have the same area.     Nor is it necessary for the shape to be regular in any sense. The following shapes will also have the same area as long as all the lines are the same.     The same idea can be used to compare volumes. For example the image below shows two pictures of the same deck of cards. Obviously the volumes of the stacks are the same since they are made of the same of cards.          Area of a Triangle Using Cavalieri s Method  Cavalieri s underlying idea is displayed in but it is probably not clear how to use it to compute an area. This example is a little more concrete and when we are done we will actually have computed an area. Suppose we have a rectangle with width and height as in .   Note that the area of the rectangle is . Since the two triangles are congruent it follows that every pair of lines drawn horizontally across them at the same relative location are also congruent. Since the area of the triangles are composed of these lines it we see that the area of each triangle will be half of the the area of the area of the rectangle: .   A rectangle divided into two triangles by a line through opposite corners. Height is labeled b and width is labeled a. Congruent horizontal lines are drawn through through each triangle at the same distance from the base of each.       Generalizing the ideas in and slightly gives us Cavalieri s Principle .   Cavalieri s Principle    Cavalieri s Principle statement of If two solid (planar) figures are contained between two parallel planes (lines) and the corresponding cross sectional areas (lines) parallel to those two planes (lines) are all in the same proportion, say , then the proportion of the volumes (areas) of the two figures will also be .     The construction we used in is only valid for right triangles. Use a parallelogram in place of our rectangle to generalize the argument to arbitrary triangles.   Notice that Cavalieri s Principle does not provide a method for computing an area. It establishes a way to determine a proportion between two areas. If one of them is known we can use the proportion to determine the other. The case of the triangles in was particularly simple since the proportion was .  For the deck of cards shown above the proportion, , is equal to one. If the cards had been cut in half before making the second stack then and the second stack would have half the volume of the first.  Cavalieri would eventually publish his results in a book titled  Geometria Indivisibilibus  . Of this Howard Eves In Great Moments in Mathematics Before 1650 said,   Cavalieri s treatise on the method of indivisibles is voluble and not clearly written, and it is not easy to learn from it precisely what Cavalieri meant by an indivisible .   It is likely that it is not easy to learn what Cavalieri meant because Cavalieri was himself unsure what an indivisible should be. Nevertheless Leibniz picked up the fundamental notion of an indivisible and transformed it into a differential when he created his Calculus Differentialis .   Circles and Ellipses  We will use Cavalieri s Principle to find the area enclosed by an ellipse by comparing it to the known area of a related circle.  We begin with the graph of which is an ellipse. We then form the circle as shown below.     Solving equation for gives and solving equation for gives Thus the proportion of a typical cross section of both figures (see the red, vertical line in the figure) is Therefore by Cavalieri's Principle the ratio of the areas enclosed by the ellipse and the circle is also . That is Thus, since the area of the circle is ,   Notice that when the ellipse becomes a circle with radius equal to and our area formula recovers the area of the circle.     To display the power and usefulness of Cavalieri s Principle we will use it to find the formula for the volume of a sphere with radius .    Half of a sphere with radius .       A cylinder with radius with a cone removed.          Show that the red circle in has the same area as the red annulus in .      Show that the volume of the solid in is .    You will need a formula for the volume of the cylinder and a formula for the volume of the cone deleted from it.      Use Cavalieri s Principle to conclude that the volume of a sphere with radius is .      Drills   Cavalieri s Principle is normally stated, as we have stated it here, in terms of volumes of solids, but it is equally applicable to the areas of planar regions.  State Cavalieri s Principle for the area of planar regions.                      Explain how the following argument violates Cavalieri s Principle : If we extract all of the radii from a circle with radius and place them side-by-side we construct a rectangle of equal area whose height has length and whose width is the circumference of the circle, or . Thus the area of the rectangle is . But we know that the area of a circle with radius is . Thus by Cavalieri s Principle , or .                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           Cavalieri s approach was slightly more abstract than Archimedes in that he did not need to use of a balance beam not even and imaginary balance beam to compare sizes. He compared them geometrically. But to sum up his slices he still needed to make a comparison. Under Leibniz the process became even more abstract. Using his techniques we no longer need to resort to comparing objects. We can compute the sums directly by relating them to indefinite integrals (antiderivatives).  That tangents and areas should be related seems remarkable at first glance. The following example will shed some light on this relationship.   A Stone Arch Bridge   A Stone Arch Bridge      When we first encountered the catenary curve in we mentioned that masons had discovered mostly from centuries of experience by trial and error that domes and arches built in the form an inverted catenary were very stable. We d like to reach the same conclusion using Calculus.                       Consider one half of a stone arch bridge drawn below.        In the positive -axis points downward. As in we will focus on the forces at a generic point with coordinates .        The problem is to find a formula for the curve with the property that the vertical component of the tangential force at is equal to the weight of the bridge from to , and the horizontal force along the length of the bridge at is constant (denoted ) .   We let denote the weight density of the stone (per cross sectional area). If denotes the area of the section of the bridge between and then is the weight of the bridge at the point . We thus have the following representation of the forces at .              Thus the slope of  is equaling , so we get the differential equation   The problem here is that we don t know what is. However, a moment s thought tells us that we do know what the differential is. If we increase to , then we can see that         Thus, by differentiating the above equation we see that the arch should satisfy the differential equation .      Show that satisfies the above differential equation for any constants , .      Show that if and , then . Compare this to the equation of the catenary in part (d) of .      illustrates the importance of catenaries in engineering, for us the most important aspect is the observation that since allows us to relate integrals (antidifferentiation) to areas. This relationship was known to both Newton and Leibniz, as well as some of their predecessors and has been called the Fundamental Theorem of Calculus in modern times. We will explore this idea more carefully in the next section and develop a more precise and useful notation.  "
 },
 {
   "id": "FIGURECavalieri",
@@ -11593,9 +11593,18 @@ var ptx_lunr_docs = [
   "body": " Cavalieri s Principle  Cavalieri s Principle  Cavalieri began with the simple observation, seen in , that since a rectangle is composed of lines, the area of the rectangle is equal to the sum of all the lines that make it up.   Cavalieri asserted that the area of the rectangle is composed of (infinitely many) horizontal lines. We have only drawn finitely many in this figure and we have separated the lines so they can be seen.      He was careful not to say that the area of the rectangle is equal to the sum of the areas of the lines . He knew, as we do, that this would be problematic since line segments do not have an area. Instead, like Newton and Leibniz later, he simply acknowledged that he did not have a comprehensive theory supporting his claims and proceeded as if line segments do have area.  If we accept this premise then it seems reasonable that any other shape we can create using the same lines will have the same area. For example the sketch below shows the parallelogram constructed from the same lines that make up the rectangle in . Clearly both have the same area.     Nor is it necessary for the shape to be regular in any sense. The following shapes will also have the same area as long as all the lines are the same.     The same idea can be used to compare volumes. For example the image below shows two pictures of the same deck of cards. Obviously the volumes of the stacks are the same since they are made of the same of cards.        "
 },
 {
-  "id": "SUBSECTIONCavalieri-13",
+  "id": "EXAMPLEAreaTriangCava",
   "level": "2",
-  "url": "SUBSECTIONCavalieri.html#SUBSECTIONCavalieri-13",
+  "url": "SUBSECTIONCavalieri.html#EXAMPLEAreaTriangCava",
+  "type": "Example",
+  "number": "20.2.0.5",
+  "title": "Area of a Triangle Using Cavalieri’s Method.",
+  "body": " Area of a Triangle Using Cavalieri s Method  Cavalieri s underlying idea is displayed in but it is probably not clear how to use it to compute an area. This example is a little more concrete and when we are done we will actually have computed an area. Suppose we have a rectangle with width and height as in .   Note that the area of the rectangle is . Since the two triangles are congruent it follows that every pair of lines drawn horizontally across them at the same relative location are also congruent. Since the area of the triangles are composed of these lines it we see that the area of each triangle will be half of the the area of the area of the rectangle: .   A rectangle divided into two triangles by a line through opposite corners. Height is labeled b and width is labeled a. Congruent horizontal lines are drawn through through each triangle at the same distance from the base of each.      "
+},
+{
+  "id": "SUBSECTIONCavalieri-14",
+  "level": "2",
+  "url": "SUBSECTIONCavalieri.html#SUBSECTIONCavalieri-14",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
@@ -11606,25 +11615,34 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "SUBSECTIONCavalieri.html#PRINCIPLECavalieri",
   "type": "Principle",
-  "number": "20.2.0.5",
+  "number": "20.2.0.7",
   "title": "Cavalieri’s Principle.",
-  "body": " Cavalieri s Principle    Cavalieri s Principle statement of If two solid figures are contained between two parallel planes and the corresponding cross sectional areas parallel to those two planes are all in the same proportion, say , then the proportion of the volumes of the two figures will also be .   "
+  "body": " Cavalieri s Principle    Cavalieri s Principle statement of If two solid (planar) figures are contained between two parallel planes (lines) and the corresponding cross sectional areas (lines) parallel to those two planes (lines) are all in the same proportion, say , then the proportion of the volumes (areas) of the two figures will also be .   "
+},
+{
+  "id": "SUBSECTIONCavalieri-16",
+  "level": "2",
+  "url": "SUBSECTIONCavalieri.html#SUBSECTIONCavalieri-16",
+  "type": "Drill",
+  "number": "20.2.0.8",
+  "title": "",
+  "body": " The construction we used in is only valid for right triangles. Use a parallelogram in place of our rectangle to generalize the argument to arbitrary triangles.  "
 },
 {
   "id": "EXAMPLECavalieriCircleEllipse",
   "level": "2",
   "url": "SUBSECTIONCavalieri.html#EXAMPLECavalieriCircleEllipse",
   "type": "Example",
-  "number": "20.2.0.6",
+  "number": "20.2.0.9",
   "title": "Circles and Ellipses.",
-  "body": " Circles and Ellipses  To see how Cavalieri used his principle we will find the area enclosed by an ellipse by comparing it to the known area of a related circle.  We begin with the graph of which is an ellipse. We then form the circle as shown below.     Solving equation for gives and solving equation for gives Thus the proportion of a typical cross section of both figures (see the red, vertical line in the figure) is Therefore by Cavalieri's Principle the ratio of the areas enclosed by the ellipse and the circle is also . That is Thus, since the area of the circle is ,   Notice that when the ellipse becomes a circle with radius equal to and our area formula recovers the area of the circle.  "
+  "body": " Circles and Ellipses  We will use Cavalieri s Principle to find the area enclosed by an ellipse by comparing it to the known area of a related circle.  We begin with the graph of which is an ellipse. We then form the circle as shown below.     Solving equation for gives and solving equation for gives Thus the proportion of a typical cross section of both figures (see the red, vertical line in the figure) is Therefore by Cavalieri's Principle the ratio of the areas enclosed by the ellipse and the circle is also . That is Thus, since the area of the circle is ,   Notice that when the ellipse becomes a circle with radius equal to and our area formula recovers the area of the circle.  "
 },
 {
   "id": "PROBLEMVolSphereCavalieri",
   "level": "2",
   "url": "SUBSECTIONCavalieri.html#PROBLEMVolSphereCavalieri",
   "type": "Problem",
-  "number": "20.2.0.7",
+  "number": "20.2.0.10",
   "title": "",
   "body": "  To display the power and usefulness of Cavalieri s Principle we will use it to find the formula for the volume of a sphere with radius .    Half of a sphere with radius .       A cylinder with radius with a cone removed.          Show that the red circle in has the same area as the red annulus in .      Show that the volume of the solid in is .    You will need a formula for the volume of the cylinder and a formula for the volume of the cone deleted from it.      Use Cavalieri s Principle to conclude that the volume of a sphere with radius is .    "
 },
@@ -11633,7 +11651,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "SUBSECTIONCavalieri.html#DRILLCavPrinArea",
   "type": "Drill",
-  "number": "20.2.0.10",
+  "number": "20.2.0.13",
   "title": "",
   "body": " Drills   Cavalieri s Principle is normally stated, as we have stated it here, in terms of volumes of solids, but it is equally applicable to the areas of planar regions.  State Cavalieri s Principle for the area of planar regions.  "
 },
@@ -11642,7 +11660,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "SUBSECTIONCavalieri.html#PROBLEMCavFail",
   "type": "Problem",
-  "number": "20.2.0.11",
+  "number": "20.2.0.14",
   "title": "",
   "body": " Explain how the following argument violates Cavalieri s Principle : If we extract all of the radii from a circle with radius and place them side-by-side we construct a rectangle of equal area whose height has length and whose width is the circumference of the circle, or . Thus the area of the rectangle is . But we know that the area of a circle with radius is . Thus by Cavalieri s Principle , or .  "
 },
@@ -11651,23 +11669,23 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "SUBSECTIONCavalieri.html#EXAMPLEStoneArchBridge",
   "type": "Example",
-  "number": "20.2.0.12",
+  "number": "20.2.0.15",
   "title": "A Stone Arch Bridge.",
   "body": " A Stone Arch Bridge   A Stone Arch Bridge      When we first encountered the catenary curve in we mentioned that masons had discovered mostly from centuries of experience by trial and error that domes and arches built in the form an inverted catenary were very stable. We d like to reach the same conclusion using Calculus.                       Consider one half of a stone arch bridge drawn below.        In the positive -axis points downward. As in we will focus on the forces at a generic point with coordinates .        The problem is to find a formula for the curve with the property that the vertical component of the tangential force at is equal to the weight of the bridge from to , and the horizontal force along the length of the bridge at is constant (denoted ) .   We let denote the weight density of the stone (per cross sectional area). If denotes the area of the section of the bridge between and then is the weight of the bridge at the point . We thus have the following representation of the forces at .              Thus the slope of  is equaling , so we get the differential equation   The problem here is that we don t know what is. However, a moment s thought tells us that we do know what the differential is. If we increase to , then we can see that         Thus, by differentiating the above equation we see that the arch should satisfy the differential equation .  "
 },
 {
-  "id": "SUBSECTIONCavalieri-26",
+  "id": "SUBSECTIONCavalieri-29",
   "level": "2",
-  "url": "SUBSECTIONCavalieri.html#SUBSECTIONCavalieri-26",
+  "url": "SUBSECTIONCavalieri.html#SUBSECTIONCavalieri-29",
   "type": "Problem",
-  "number": "20.2.0.17",
+  "number": "20.2.0.20",
   "title": "",
   "body": "   Show that satisfies the above differential equation for any constants , .      Show that if and , then . Compare this to the equation of the catenary in part (d) of .    "
 },
 {
-  "id": "SUBSECTIONCavalieri-27",
+  "id": "SUBSECTIONCavalieri-30",
   "level": "2",
-  "url": "SUBSECTIONCavalieri.html#SUBSECTIONCavalieri-27",
+  "url": "SUBSECTIONCavalieri.html#SUBSECTIONCavalieri-30",
   "type": "Paragraph (with a defined term)",
   "number": "",
   "title": "",
