@@ -14,7 +14,7 @@
 <!--******************************************-->
 <head xmlns:og="http://ogp.me/ns#" xmlns:book="https://ogp.me/ns/book#">
 <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-<title>The Gaussian Distribution</title>
+<title></title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
 <link rel="stylesheet" href="_static/pretext/fonts/material-symbols-outlined.css">
@@ -64,14 +64,14 @@ eBookConfig.allow_pairs = false;
 eBookConfig.enableScratchAC = false;
 eBookConfig.build_info = "";
 eBookConfig.python3 = null;
-eBookConfig.runestone_version = '8.4.5';
+eBookConfig.runestone_version = '8.4.6';
 eBookConfig.jobehost = '';
 eBookConfig.proxyuri_runs = '';
 eBookConfig.proxyuri_files = '';
 eBookConfig.enable_chatcodes =  false;
 </script>
 <!--*** Runestone Services ***-->
-<script src="_static/prefix-runtime.a0088f9add41fca6.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.c97e392d8ab1b208.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.52ceae47a9e6e8ed.css">
+<script src="_static/prefix-runtime.1efc9cb8a1f8a2d7.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.aca9c30d77eb9bbd.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.52ceae47a9e6e8ed.css">
 <script src="_static/pretext/js/dist/lti_iframe_resizer.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
 </script>
 </head>
@@ -678,7 +678,7 @@ eBookConfig.enable_chatcodes =  false;
 <li class="toc-item toc-chapter contains-active">
 <div class="toc-title-box"><a href="CHAPTERApproximationIntegral.html" class="internal"><span class="codenumber">22</span> <span class="title">More Approximation Methods</span></a></div>
 <ul class="structural toc-item-list contains-active" id="ptx-toc-group-CHAPTERApproximationIntegral">
-<li class="toc-item toc-section active"><div class="toc-title-box"><a href="SECTIONGaussianDistribution.html" class="internal"><span class="codenumber">22.1</span> <span class="title">The Gaussian Distribution</span></a></div></li>
+<li class="toc-item toc-section active"><div class="toc-title-box"><a href="SECTIONGaussianDistribution.html" class="internal"><span class="codenumber">22.1</span> <span class="title"></span></a></div></li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="SECTIONPowerSeries.html" class="internal"><span class="codenumber">22.2</span> <span class="title">Representing the Natural Exponential Function by a Power Series</span></a></div>
 <ul id="ptx-toc-group-SECTIONPowerSeries" class="structural toc-item-list">
@@ -735,7 +735,12 @@ eBookConfig.enable_chatcodes =  false;
 <ul id="ptx-toc-group-PARTNoHome" class="structural toc-item-list">
 <li class="toc-item toc-chapter">
 <div class="toc-title-box"><a href="ParmetricInt.html" class="internal"><span class="codenumber">26</span> <span class="title">Integration With Parametric Functions</span></a></div>
-<ul id="ptx-toc-group-ParmetricInt" class="structural toc-item-list"><li class="toc-item toc-section"><div class="toc-title-box"><a href="SECTIONParametricInt.html" class="internal"><span class="codenumber">26.1</span> <span class="title">Parametric Functions and Integration</span></a></div></li></ul>
+<ul id="ptx-toc-group-ParmetricInt" class="structural toc-item-list">
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="SECTIONParametricInt.html" class="internal"><span class="codenumber">26.1</span> <span class="title">Parametric Functions, Polar Coordinates, and Integration</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="SECTIONArcLength.html" class="internal"><span class="codenumber">26.2</span> <span class="title">Arc Length</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="SECTIONPolarCoords.html" class="internal"><span class="codenumber">26.3</span> <span class="title">Polar Coordinates</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="ParmetricInt-5.html" class="internal"><span class="codenumber">26.4</span> <span class="title">Integrals in Polar Coordinates</span></a></div></li>
+</ul>
 </li>
 <li class="toc-item toc-chapter">
 <div class="toc-title-box"><a href="problems.html" class="internal"><span class="codenumber">27</span> <span class="title">Bob’s Homework Problems</span></a></div>
@@ -804,7 +809,7 @@ eBookConfig.enable_chatcodes =  false;
 <main class="ptx-main"><div id="ptx-content" class="ptx-content">
 <section class="section" id="SECTIONGaussianDistribution">
 <h1 class="heading hide-type">
-<span class="type">Section</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">22.1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">The Gaussian Distribution</span>
+<span class="type">Section</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">22.1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title"></span>
 </h1>
 <article class="exercise exercise-like" id="SECTIONGaussianDistribution-1"><h2 class="heading">
 <span class="type">Problem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">22.1.0.1</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
@@ -835,9 +840,9 @@ eBookConfig.enable_chatcodes =  false;
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Problem 22.1.0.1"><a tabindex="-1" href="#SECTIONGaussianDistribution-1" title="Copy heading and permalink for Problem 22.1.0.1" aria-label="Copy heading and permalink for Problem 22.1.0.1">🔗</a></div>
 </article>
-<div class="para logical" id="SECTIONGaussianDistribution-3">
+<div class="para logical" id="SECTIONGaussianDistribution-2">
 <div class="para">We mentioned earlier that it is widely accepted that a person’s IQ (intelligence quotient) is normally distributed with a mean of <span class="process-math">\(100\)</span> and a standard deviation of 15.  We mentioned that it is also widely accepted that someone with an IQ of 140 or above is in the genius range and that the probability of a random person having an IQ less than or equal to 140 is given by</div>
-<div class="displaymath process-math" id="SECTIONGaussianDistribution-3-3">
+<div class="displaymath process-math" id="SECTIONGaussianDistribution-2-3">
 \begin{equation*}
 \frac{1}{15\sqrt{2}}\int^{140}_{x=-\infty
 }{e^{-\frac{1}{2}{\left(\frac{x-100}{15}\right)}^2}}\dx{x}\approx
@@ -845,51 +850,51 @@ eBookConfig.enable_chatcodes =  false;
 \end{equation*}
 </div>
 <div class="para">Using this measurement, someone is considered to be of “superior intelligence” if they have an IQ between 110 and 120.  A reasonable question to ask is “What is the probability of a person chosen at random having an IQ score which is considered superior intelligence level?” Mathematically, this is given by the area of the blue region under the following bell–shaped curve.</div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SECTIONGaussianDistribution-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SECTIONGaussianDistribution-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="image-box" style="width: 100%; margin-left: 0%; margin-right: 0%;"><img src="external/IC/BellCurveIQ.png" class="contained"></div>
-<div class="para logical" id="SECTIONGaussianDistribution-5">
+<div class="para logical" id="SECTIONGaussianDistribution-4">
 <div class="para">As we mentioned in <a href="section-OtherIntApplications.html#EXERCISEDefineConvIndInt" class="xref" data-knowl="./knowl/xref/EXERCISEDefineConvIndInt.html" data-reveal-label="Reveal" data-close-label="Close" title="Problem 21.4.0.26: Convergence of an Improper Integral">Problem 21.4.0.26</a>, the equation of the curve may look strange, but it takes into account that the curve is centered at the mean of <span class="process-math">\(100\)</span> and has a standard deviation of <span class="process-math">\(15\text{.}\)</span>  It also has the property that the total area under the curve is equal to one so that the probability that a person’s IQ falls between <span class="process-math">\(-\infty\)</span> and <span class="process-math">\(\infty \)</span> is one.  This bell–shaped curve is called the Gaussian distribution in honor of <a class="external" href="https://mathshistory.st-andrews.ac.uk/Biographies/Gauss/" target="_blank">Karl Friedrich Gauss</a> (1777–1855), who developed such a curve to determine the probability of errors in astronomical observations, though he was not the first to consider such a probability distribution.  Nonetheless, the probability of a random person’s IQ falling between 110 and 120 is given by</div>
-<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/EXERCISEDefineConvIndInt.html" id="SECTIONGaussianDistribution-5-11">
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/EXERCISEDefineConvIndInt.html" id="SECTIONGaussianDistribution-4-11">
 \begin{equation*}
 \frac{1}{15\sqrt{2\pi}} \int^{120}_{x=110}
 {e^{-\frac{1}{2}{\left(\frac{x-100}{15}\right)}^2}} \dx{x}
 \end{equation*}
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SECTIONGaussianDistribution-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SECTIONGaussianDistribution-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="SECTIONGaussianDistribution-6">As we mentioned before, computing this integral poses a problem, as none of the antidifferentiation techniques we learned can determine an antiderivative for <span class="process-math">\(e^{-\frac{1}{2}{\left(\frac{x-100}{15}\right)}^2}\text{.}\)</span> In fact, the antiderivative of this cannot be written in any form using the functions we are familiar with.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SECTIONGaussianDistribution-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="SECTIONGaussianDistribution-5">As we mentioned before, computing this integral poses a problem, as none of the antidifferentiation techniques we learned can determine an antiderivative for <span class="process-math">\(e^{-\frac{1}{2}{\left(\frac{x-100}{15}\right)}^2}\text{.}\)</span> In fact, the antiderivative of this cannot be written in any form using the functions we are familiar with.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SECTIONGaussianDistribution-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para logical" id="SECTIONGaussianDistribution-7">
+<div class="para logical" id="SECTIONGaussianDistribution-6">
 <div class="para">One way to handle this in a statistics class is to use a substitution to simplify the integrand a bit.  We want the random variable <span class="process-math">\(x\)</span> representing a person’s IQ score to satisfy</div>
-<div class="displaymath process-math" id="SECTIONGaussianDistribution-7-3">
+<div class="displaymath process-math" id="SECTIONGaussianDistribution-6-3">
 \begin{equation*}
 110\le x\le 120
 \end{equation*}
 </div>
 <div class="para">Manipulating this, we have</div>
-<div class="displaymath process-math" id="SECTIONGaussianDistribution-7-4">
+<div class="displaymath process-math" id="SECTIONGaussianDistribution-6-4">
 \begin{equation*}
 110-100\le x-100\le 120-100
 \end{equation*}
 </div>
-<div class="displaymath process-math" id="SECTIONGaussianDistribution-7-5">
+<div class="displaymath process-math" id="SECTIONGaussianDistribution-6-5">
 \begin{equation*}
 \frac{10}{15}\le \frac{x-100}{15}\le \frac{20}{15}
 \end{equation*}
 </div>
 <div class="para">Setting <span class="process-math">\(z=\frac{x-100}{15}\text{,}\)</span> we see that we want a value for</div>
-<div class="displaymath process-math" id="SECTIONGaussianDistribution-7-7">
+<div class="displaymath process-math" id="SECTIONGaussianDistribution-6-7">
 \begin{equation*}
 \frac{1}{\sqrt{2\pi}}\int^{\frac{4}{3}}_{z=\frac{2}{3}}
 e^{-{\frac{1}{2}z^2}}\dx{z}
 \end{equation*}
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SECTIONGaussianDistribution-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SECTIONGaussianDistribution-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para logical" id="SECTIONGaussianDistribution-8">
+<div class="para logical" id="SECTIONGaussianDistribution-7">
 <div class="para">The random variable <span class="process-math">\(z\)</span> follows a standard normal distribution meaning that it has a normal distribution which has been “standardized” to have a mean of <span class="process-math">\(0\)</span> and a standard deviation of <span class="process-math">\(1\text{.}\)</span>  However, we still don’t have any techniques for computing an antiderivative for <span class="process-math">\(e^{-{\frac{1}{2}z}^2}\text{.}\)</span>  There are tables and computer programs which provide approximations for such “<span class="process-math">\(z\)</span> values.” For example, using such approximation techniques, we can determine that</div>
-<div class="displaymath process-math" id="SECTIONGaussianDistribution-8-8">
+<div class="displaymath process-math" id="SECTIONGaussianDistribution-7-8">
 \begin{equation*}
 \frac{1}{\sqrt{2\pi}}
 \int^{\frac{4}{3}}_{z=\frac{2}{3}}{e^{-{\frac{1}{2}z}^2}dz}
@@ -897,9 +902,9 @@ e^{-{\frac{1}{2}z^2}}\dx{z}
 \end{equation*}
 </div>
 <div class="para">But this still begs the question, “How was this approximation determined?” There are many other integrands for which antiderivatives cannot be determined.  In this chapter, we will be exploring two such methods.  The first method is to replace the integrand — in this case <span class="process-math">\(e^{-{\frac{1}{2}z}^2}\)</span> — with a function which is more easily integrated, hoping we can keep control of how far off this approximation is.  The second is to actually replace the integral which is an infinite sum of infinitesimals with a finite sum of finite quantities. Again, we will want to keep track of how close our approximation is.  Both approaches have their advantages and disadvantages.</div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SECTIONGaussianDistribution-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SECTIONGaussianDistribution-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Section 22.1: The Gaussian Distribution"><a tabindex="-1" href="#SECTIONGaussianDistribution" title="Copy heading and permalink for Section 22.1: The Gaussian Distribution" aria-label="Copy heading and permalink for Section 22.1: The Gaussian Distribution">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Section 22.1"><a tabindex="-1" href="#SECTIONGaussianDistribution" title="Copy heading and permalink for Section 22.1" aria-label="Copy heading and permalink for Section 22.1">🔗</a></div>
 </section>
 </div>
 <div id="ptx-content-footer" class="ptx-content-footer">
