@@ -19,50 +19,68 @@
 </head>
 <body class="ignore-math">
 <article class="example example-like"><h2 class="heading">
-<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.1.0.6</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">An Integral is Not (Necessarily) an Area.</span>
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.1.1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">An Integral is Not (Necessarily) an Area.</span>
 </h2>
 <div class="para">Although definite integrals and areas are not the same thing they are closely related. So closely related in fact that your intuitive understanding of area can help with understanding integrals. But be careful. Always confirm your intuition.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#EXAMPLEIntAreaNonEqiv-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div> 
 <div class="para logical">
-<div class="para">Here is a problem where thinking of an integral as an area will fail. Suppose we want to compute the area under a sine curve between <span class="process-math">\(0\)</span> and <span class="process-math">\(2\pi \text{.}\)</span> Seems simple enough. The area will be given by the integral:</div>
+<div class="para">Here is a problem where thinking of an integral as an area will fail. Suppose we want to compute the area under a sine curve between <span class="process-math">\(0\)</span> and <span class="process-math">\(2\pi \text{.}\)</span> Seems simple enough. A moment’s thought will convince you that the area will be given by the integral</div>
 <div class="displaymath process-math">
 \begin{equation*}
 A=\int_{x=0}^{2\pi }\sin\left(x\right)\dx{x}.
 \end{equation*}
 </div>
+<div class="para">but this is clearly wrong. Do you see why?</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#EXAMPLEIntAreaNonEqiv-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para logical">
 <div class="para">Computing the integral we see that the area is</div>
 <div class="displaymath process-math">
 \begin{align*}
 A\amp{}=\tbeval{\left(\int\sin\left(x\right)\dx{x}\right)
-}{x=0}{2\pi } \\
+}{x=0}{2\pi }\\
 \amp{}=
-\tbeval{\cos\left(x\right)}{x=0}{2\pi } \\
+\tbeval{\cos\left(x\right)}{x=0}{2\pi }\\
 \amp{}= \cos\left(2\pi \right) - \cos\left(0\right)
 \end{align*}
 </div>
 <div class="para">So the area under a sine curve is zero? That makes no sense. Do you see what went wrong? Think about this for a few minutes before reading on.</div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#EXAMPLEIntAreaNonEqiv-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#EXAMPLEIntAreaNonEqiv-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>      
 <div class="para logical">
-<div class="para">Recall that a definite integral is the difference between two values of an accumulation function. In this case the accumulation function is</div>
-<div class="displaymath process-math">
+<div class="para">Recall from <a href="SECTIONInDefInt.html#COROLLARYDefInt" class="xref" data-knowl="./knowl/xref/COROLLARYDefInt.html" data-reveal-label="Reveal" data-close-label="Close" title="Corollary 20.3.0.6: The Definite Integral">Corollary 20.3.0.6</a> that a definite integral is the difference between two values of an accumulation function. In this case the accumulation function is</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/COROLLARYDefInt.html">
 \begin{equation*}
 F(x) = \int_{t=0}^{x }\sin\left(t\right)\dx{t}
 \end{equation*}
 </div>
-<div class="para">because we are accummulating the products <span class="process-math">\(\sin\left(t\right)\dx{t}\)</span> starting at <span class="process-math">\(t=0\text{.}\)</span> Betweeen <span class="process-math">\(0\)</span> and <span class="process-math">\(\pi \)</span> the typical differential <span class="process-math">\(\sin\left(t\right)\dx{t}\)</span> can be viewed as the area of the rectangle in the following sketch.</div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#EXAMPLEIntAreaNonEqiv-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div> <div class="image-box" style="width: 50%; margin-left: 25%; margin-right: 25%;"><img src="external/IC/IntSine0Pi.png" class="contained"></div> 
-<div class="para">However <span class="process-math">\(\sin\left(x\right)\lt0 \)</span> when <span class="process-math">\(x\)</span> is between <span class="process-math">\(\pi \)</span> and <span class="process-math">\(2\pi \text{.}\)</span> In that case is it still safe to think of the product <span class="process-math">\(\sin\left(t\right)\dx{t}\)</span> as an area? Consider the following sketch.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#EXAMPLEIntAreaNonEqiv-2-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div> <div class="image-box" style="width: 60%; margin-left: 20%; margin-right: 20%;"><img src="external/IC/IntSine02Pi.png" class="contained"></div> 
-<div class="para">It certainly looks like we have an area when <span class="process-math">\(x\gt\pi
-\text{.}\)</span> But since <span class="process-math">\(\sin\left(x\right)\lt0 \)</span> and <span class="process-math">\(\dx{t} \ge0 \)</span> the product <span class="process-math">\(\sin\left(t\right)\dx{t}\)</span> is also less than zero. But by definition an area is always a positive number. Thus no matter how suggestive our picture might be, when <span class="process-math">\(x\gt{\pi }\)</span> the product <span class="process-math">\(\sin\left(t\right)\dx{t}\)</span> does not represent an area. Do you see why?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#EXAMPLEIntAreaNonEqiv-2-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div> 
-<div class="para">This also explains why the value of our integral is zero. For each product <span class="process-math">\(\sin\left(t\right)\dx{t}\)</span> between <span class="process-math">\(0\)</span> and <span class="process-math">\(\pi \)</span> there is one between <span class="process-math">\(\pi \)</span> and <span class="process-math">\(2\pi \)</span> with the same magnitude but opposite sign. Thus accumulating of all of them results in a total sum of zero.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#EXAMPLEIntAreaNonEqiv-2-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div> 
-<div class="para">It is tempting to call the area above the graph of <span class="process-math">\(\sin\left(x\right)\)</span> and between <span class="process-math">\(\pi \)</span> and <span class="process-math">\(2\pi \)</span> a <em class="emphasis">negative area</em>, and many people do, but this is not a good habit to fall into and we would discourage you from adopting it. The bottom line is that a definite integral corresponds to an area if and only if the differentials being accumulated are all positive as in our previous examples<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#EXAMPLEIntAreaNonEqiv-2-9" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para">because we are accummulating  products of the form <span class="process-math">\({\sin\left(t\right)\dx{t}} \)</span> starting at <span class="process-math">\({t=0} \text{.}\)</span> Betweeen <span class="process-math">\(0\)</span> and <span class="process-math">\(\pi \)</span> the typical differential is given by</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/COROLLARYDefInt.html">
+\begin{equation*}
+\sin\left(t\right)\dx{t}
+\end{equation*}
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Example 21.1.0.6: An Integral is Not (Necessarily) an Area"><a tabindex="-1" href="#EXAMPLEIntAreaNonEqiv" title="Copy heading and permalink for Example 21.1.0.6: An Integral is Not (Necessarily) an Area" aria-label="Copy heading and permalink for Example 21.1.0.6: An Integral is Not (Necessarily) an Area">🔗</a></div>
-</article><span class="incontext"><a class="internal" href="SECTIONIntegrationExamples.html#EXAMPLEIntAreaNonEqiv">In Context</a></span>
+<div class="para">which can be viewed as the area of the rectangle in the following sketch.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#EXAMPLEIntAreaNonEqiv-2-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> <div class="image-box" style="width: 40%; margin-left: 30%; margin-right: 30%;"><img src="external/IC/IntSine0Pi.png" class="contained"></div> 
+<div class="para">However between <span class="process-math">\(\pi \)</span> and <span class="process-math">\(2\pi \)</span> we see that <span class="process-math">\(\sin\left(x\right)\lt0 \text{.}\)</span>  Is it still safe to think of the product <span class="process-math">\(\sin\left(t\right)\dx{t}\)</span> as an area in that case? Consider the following sketch.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#EXAMPLEIntAreaNonEqiv-2-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> <div class="image-box" style="width: 40%; margin-left: 30%; margin-right: 30%;"><img src="external/IC/IntSinePi2Pi.png" class="contained"></div> 
+<div class="para logical">
+<div class="para">It is certainly true that the <span class="process-math">\(x\)</span>-axis and the graph of <span class="process-math">\(y=\sin\left(x\right)\)</span> enclose an  area. But on the interval <span class="process-math">\([\pi ,2\pi]  \)</span> we have <span class="process-math">\({\sin\left(x\right)\lt0 } \)</span> and <span class="process-math">\(\dx{t} \ge0 \)</span> so that <span class="process-math">\(\sin\left(t\right)\dx{t}\lt{} 0\text{.}\)</span> Since an  area, by definition, is always a positive number no matter how suggestive our picture might be, when <span class="process-math">\({x\gt{\pi }} \)</span> the product</div>
+<div class="displaymath process-math">
+\begin{equation*}
+\sin\left(t\right)\dx{t}
+\end{equation*}
+</div>
+<div class="para">can not represent an area.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#EXAMPLEIntAreaNonEqiv-2-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para">This also explains why the value of our integral is zero. For each product <span class="process-math">\(x_1\)</span> in the interval <span class="process-math">\((0,\pi ) \)</span> there is a corresponding <span class="process-math">\(x_2\)</span> in the interval <span class="process-math">\((\pi
+,2\pi)\)</span> where <span class="process-math">\(\sin\left(x_2\right)=-\sin\left(x_1\right)\text{.}\)</span>  Thus accumulating of all of them results in a total sum of zero.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#EXAMPLEIntAreaNonEqiv-2-9" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> <div class="image-box" style="width: 65%; margin-left: 17.5%; margin-right: 17.5%;"><img src="external/IC/IntSine02Pi.png" class="contained"></div> 
+<div class="para">It is tempting to call the area enclosed by the <span class="process-math">\(x\)</span>-axis and the graph on the interval <span class="process-math">\([\pi ,2\pi ]\)</span> a <em class="emphasis">negative area</em>, and many people do exactly that.  But it is not a good habit to fall into and we would discourage you from adopting it. The bottom line is that a definite integral might correspond to an area if the differentials being accumulated are all positive as in our previous examples.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#EXAMPLEIntAreaNonEqiv-2-11" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 21.2.1.1: An Integral is Not (Necessarily) an Area"><a tabindex="-1" href="#EXAMPLEIntAreaNonEqiv" title="Copy heading and permalink for Example 21.2.1.1: An Integral is Not (Necessarily) an Area" aria-label="Copy heading and permalink for Example 21.2.1.1: An Integral is Not (Necessarily) an Area">🔗</a></div>
+</article><span class="incontext"><a class="internal" href="SECTIONAreasAndVolumes.html#EXAMPLEIntAreaNonEqiv">In Context</a></span>
 </body>
 </html>
