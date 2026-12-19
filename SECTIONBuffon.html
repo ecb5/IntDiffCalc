@@ -15,6 +15,7 @@
 <head xmlns:og="http://ogp.me/ns#" xmlns:book="https://ogp.me/ns/book#">
 <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
 <title>The Buffon Needle Problem</title>
+<meta name="robots" content="noindex, nofollow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
 <link rel="stylesheet" href="_static/pretext/fonts/material-symbols-outlined.css">
@@ -24,6 +25,7 @@
 @counter-style ptx-marker-2 { system: extends decimal; prefix: '('; suffix: ') '; }
 @counter-style ptx-marker-3 { system: extends lower-alpha; prefix: '('; suffix: ') '; }
 @counter-style ptx-marker-4 { system: extends upper-roman; prefix: '('; suffix: ') '; }
+@counter-style ptx-marker-5 { system: extends lower-roman; prefix: '('; suffix: ')  '; }
 </style>
 <script type="module">import { startMathJax } from './_static/pretext/js/dist/mathjax_startup.js';
 startMathJax({
@@ -42,8 +44,8 @@ lang: "en-US",
 <meta name="twitter:description" content="From Practice to Theory">
 <meta property="og:description" content="From Practice to Theory">
 <meta name="twitter:card" content="summary">
-<script src="_static/pretext/js/jquery.min.js"></script><script src="_static/pretext/js/dist/pretext-core.js?v=2.56"></script><script src="_static/pretext/js/dist/pretext-read-aloud.js?v=2.56"></script><!--** eBookCongig is necessary to configure interactive       **-->
-<!--** Runestone components to run locally in reader's browser **-->
+<script src="_static/pretext/js/jquery.min.js"></script><script src="_static/pretext/js/dist/pretext-core.js?v=2.59"></script><script src="_static/pretext/js/dist/pretext-read-aloud.js?v=2.59"></script><!--** eBookConfig configures Runestone components to run      **-->
+<!--** locally in the reader's browser                         **-->
 <!--** No external communication:                              **-->
 <!--**     log level is 0, Runestone Services are disabled     **-->
 <script type="text/javascript">
@@ -54,24 +56,13 @@ eBookConfig.course = 'PTX_Course_Title_Here';
 eBookConfig.basecourse = 'PTX_Base_Course';
 eBookConfig.isLoggedIn = false;
 eBookConfig.email = '';
-eBookConfig.isInstructor = false;
 eBookConfig.logLevel = 0;
 eBookConfig.username = '';
-eBookConfig.readings = null;
-eBookConfig.activities = null;
-eBookConfig.downloadsEnabled = false;
-eBookConfig.allow_pairs = false;
 eBookConfig.enableScratchAC = false;
-eBookConfig.build_info = "";
-eBookConfig.python3 = null;
-eBookConfig.runestone_version = '8.4.6';
-eBookConfig.jobehost = '';
-eBookConfig.proxyuri_runs = '';
-eBookConfig.proxyuri_files = '';
-eBookConfig.enable_chatcodes =  false;
+eBookConfig.runestone_version = '8.4.8';
 </script>
 <!--*** Runestone Services ***-->
-<script src="_static/prefix-runtime.1efc9cb8a1f8a2d7.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.aca9c30d77eb9bbd.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.52ceae47a9e6e8ed.css">
+<script src="_static/prefix-runtime.192da8b8aa8af17e.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.e435badf01969432.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.7bf230f34dbe9689.css">
 <script src="_static/pretext/js/dist/lti_iframe_resizer.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
 </script>
 </head>
@@ -819,9 +810,9 @@ eBookConfig.enable_chatcodes =  false;
 <figure class="figure figure-like" id="FIGUREGeorgesBuffon"><div class="image-box" style="width: 30%; margin-left: 35%; margin-right: 35%;"><img src="external/IC/GeorgesBuffon.png" class="contained" alt="Portrait of Georges Buffon"></div>
 <figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.1.0.1<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Georges Buffon (1707–1788)<div class="autopermalink" aria-hidden="true" data-description="Figure 21.1.0.1"><a tabindex="-1" href="#FIGUREGeorgesBuffon" title="Copy heading and permalink for Figure 21.1.0.1" aria-label="Copy heading and permalink for Figure 21.1.0.1">🔗</a></div></figcaption>
 </figure>
-<div class="para" id="SECTIONBuffon-4">In 1777 <a class="external" href="https://mathshistory.st-andrews.ac.uk/Biographies/Buffon/" target="_blank">Georges Louis Leclerc</a>, <i class="foreign">Le Comte de Buffon<details class="ptx-footnote" aria-live="polite" id="SECTIONBuffon-4-2-1"><summary class="ptx-footnote__number" title="Footnote 21.1"><sup> 1 </sup></summary>
-<div class="ptx-footnote__contents" id="SECTIONBuffon-4-2-1">the Count of Buffon
-</div></details></i> solved what is now called the <dfn class="terminology">Buffon Needle Problem</dfn>, and presented his solution to the Royal Academy of Science in Paris. The simplest version of the problem is this:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SECTIONBuffon-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="SECTIONBuffon-4">In 1777 <a class="external" href="https://mathshistory.st-andrews.ac.uk/Biographies/Buffon/" target="_blank">Georges Louis Leclerc</a>, <i class="foreign">Le Comte de Buffon</i><details class="ptx-footnote" aria-live="polite" id="SECTIONBuffon-4-3"><summary class="ptx-footnote__number" title="Footnote 21.1"><sup> 1 </sup></summary>
+<div class="ptx-footnote__contents" id="SECTIONBuffon-4-3">the Count of Buffon
+</div></details> solved what is now called the <dfn class="terminology">Buffon Needle Problem</dfn>, and presented his solution to the Royal Academy of Science in Paris. The simplest version of the problem is this:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SECTIONBuffon-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <blockquote class="blockquote" id="SECTIONBuffon-5">
 <div class="para" id="SECTIONBuffon-5-1">Compute the probability that if a needle (Buffon actually said “baguette”) of a fixed length is dropped onto a lined plane where the distance between the lines is the same as the length of the needle will cross one of the lines. Buffon had found that the probability was exactly <span class="process-math">\(\frac{2}{\pi}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SECTIONBuffon-5-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
@@ -838,7 +829,7 @@ eBookConfig.enable_chatcodes =  false;
 <div class="para" id="SECTIONBuffon-9">Or as Buffon put it:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SECTIONBuffon-9" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <blockquote class="blockquote" id="SECTIONBuffon-10">
-<div class="para" id="SECTIONBuffon-10-1">Analysis is the only instrument that has been used up-to-now in the science of probabilities to determine and to fix the ratios of chance; Geometry appeared hardly appropriate for such a delicate matter; nevertheless if one looks at it closely, it will be easily recognized that this advantage of Analysis over Geometry is quite accidental, and that chance according to whether it is modified and conditioned is in the domain of geometry as well as in that of analysis; to be assured of this, it is enough to see that games and problems of conjecture ordinarily revolve only around the ratios of discrete quantities; the human mind, rather familiar with numbers than with measurements of size, has always preferred them . . .   to put therefore Geometry in possession of its rights on the science of chance is only a matter of inventing some games that revolve on size and on its ratios or to analyse the small number of those of this nature that are already found . . .<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SECTIONBuffon-10-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="SECTIONBuffon-10-1">Analysis is the only instrument that has been used up-to-now in the science of probabilities to determine and to fix the ratios of chance; Geometry appeared hardly appropriate for such a delicate matter; nevertheless if one looks at it closely, it will be easily recognized that this advantage of Analysis over Geometry is quite accidental, and that chance according to whether it is modified and conditioned is in the domain of geometry as well as in that of analysis; to be assured of this, it is enough to see that games and problems of conjecture ordinarily revolve only around the ratios of discrete quantities; the human mind, rather familiar with numbers than with measurements of size, has always preferred them; games are a proof of it because their laws are a continual arithmetic; to put therefore Geometry in possession of its rights on the science of chance is only a matter of inventing some games that revolve on size and on its ratios or to analyse the small number of those of this nature that are already found . . .<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SECTIONBuffon-10-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <cite class="attribution">―Buffon, from  “Essai  d’Arithmétique  Morale,”      <span class="booktitle">Supplement  a  l’Histoire  Naturelle</span>  4:  46-­‐148</cite><div class="autopermalink" aria-hidden="true" data-description="Quotation"><a tabindex="-1" href="#SECTIONBuffon-10" title="Copy heading and permalink for Quotation" aria-label="Copy heading and permalink for Quotation">🔗</a></div>
 </blockquote>
@@ -986,12 +977,11 @@ white region}}{\text{area of the rectangle} }\)</span> suppose we randomly choos
 <span class="type">Problem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.1.0.7</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">The Monte Carlo Method.</span>
 </h2>
 <div class="introduction" id="PROBLEMMonteCarloIntro-2">
-<div class="para" id="PROBLEMMonteCarloIntro-2-1">One of the authors (Rogers) once performed Buffon’s experiment with a group of students (we substituted coffee stirrers for needles) and found that that <span class="process-math">\(64\)</span> out of <span class="process-math">\(100\)</span> “needles” landed crossing a grid line.  This would suggest that the probability of a hit is approximately <span class="process-math">\(\frac{64}{100}=0.64\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#PROBLEMMonteCarloIntro-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="PROBLEMMonteCarloIntro-2-1">Although  it was not Buffon’s intention to find an estimate of <span class="process-math">\(\pi\text{,}\)</span> this problem can actually be put to that purpose. One of the authors (Rogers) once performed Buffon’s experiment with a group of students (we substituted coffee stirrers for needles) and found that that <span class="process-math">\(64\)</span> out of <span class="process-math">\(100\)</span> “needles” landed crossing a grid line.  This would suggest that the probability of a hit is approximately <span class="process-math">\(\frac{64}{100}=0.64\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#PROBLEMMonteCarloIntro-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 </div>
 <article class="task exercise-like" id="PROBLEMMonteCarloIntro-3"><h3 class="heading"><span class="codenumber">(a)</span></h3>
-<div class="para" id="PROBLEMMonteCarloIntro-3-1-1">Use toothpicks, or coffee stirrers to run Buffon’s experiment one thousand times (get some friends to help). Use the result to estimate the value of <span class="process-math">\(\pi
-\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#PROBLEMMonteCarloIntro-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="PROBLEMMonteCarloIntro-3-1-1">Use toothpicks (or coffee stirrers, or whatever) to run Buffon’s experiment one hundred times (get some friends to help). Use the result to estimate the value of <span class="process-math">\(\pi \text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#PROBLEMMonteCarloIntro-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 21.1.0.7.a"><a tabindex="-1" href="#PROBLEMMonteCarloIntro-3" title="Copy heading and permalink for Task 21.1.0.7.a" aria-label="Copy heading and permalink for Task 21.1.0.7.a">🔗</a></div>
 </article>
@@ -1006,7 +996,7 @@ white region}}{\text{area of the rectangle} }\)</span> suppose we randomly choos
 <div class="autopermalink" aria-hidden="true" data-description="Task 21.1.0.7.c"><a tabindex="-1" href="#PROBLEMMonteCarloIntro-5" title="Copy heading and permalink for Task 21.1.0.7.c" aria-label="Copy heading and permalink for Task 21.1.0.7.c">🔗</a></div>
 </article>
 <div class="conclusion" id="PROBLEMMonteCarloIntro-6">
-<div class="para" id="PROBLEMMonteCarloIntro-6-1"> Of course, this experiment only provides an approximation of the probability. Moreover it is not a very accurate approximation because we only did <span class="process-math">\(100\)</span> throws.  but generally speaking the more simulations you run the better the approximation will be so in theory, if we could do a lot of throws, say <span class="process-math">\(100,000\text{,}\)</span> we could get a more accurate approximation.  Performing this experiment <span class="process-math">\(100,000\)</span> times is not practical, but simulating it on a computer is entirely reasonable.  This is the essence of an approximation technique known as the <dfn class="terminology">Monte Carlo Method</dfn>—simulate an experiment on a computer a large number of times and use it to approximate some unknown parameter.  This technique is often used in industry and finance especially when there are no known formulas to work with.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#PROBLEMMonteCarloIntro-6-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="PROBLEMMonteCarloIntro-6-1"> Of course, this experiment only provides an approximation of the probability. Moreover it is not a very accurate approximation because we only did one hundred throws.  Generally speaking the more simulations you run the better the approximation will be so in theory, if we could do a lot of throws, say <span class="process-math">\(100,000\text{,}\)</span> we could get a more accurate approximation.  Performing this experiment <span class="process-math">\(100,000\)</span> times is not practical, but simulating it on a computer is entirely reasonable.  This is the essence of an approximation technique known as the <dfn class="terminology">Monte Carlo Method</dfn>—simulate an experiment on a computer a large number of times and use it to approximate some unknown parameter.  This technique is often used in industry and finance especially when there are no known formulas to work with.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#PROBLEMMonteCarloIntro-6-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Problem 21.1.0.7: The Monte Carlo Method"><a tabindex="-1" href="#PROBLEMMonteCarloIntro" title="Copy heading and permalink for Problem 21.1.0.7: The Monte Carlo Method" aria-label="Copy heading and permalink for Problem 21.1.0.7: The Monte Carlo Method">🔗</a></div>

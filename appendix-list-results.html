@@ -15,6 +15,7 @@
 <head xmlns:og="http://ogp.me/ns#" xmlns:book="https://ogp.me/ns/book#">
 <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
 <title>List of Theorems, Lemmas, Corollaries, Examples, Exercises, and Definitions</title>
+<meta name="robots" content="noindex, nofollow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
 <link rel="stylesheet" href="_static/pretext/fonts/material-symbols-outlined.css">
@@ -24,6 +25,7 @@
 @counter-style ptx-marker-2 { system: extends decimal; prefix: '('; suffix: ') '; }
 @counter-style ptx-marker-3 { system: extends lower-alpha; prefix: '('; suffix: ') '; }
 @counter-style ptx-marker-4 { system: extends upper-roman; prefix: '('; suffix: ') '; }
+@counter-style ptx-marker-5 { system: extends lower-roman; prefix: '('; suffix: ')  '; }
 </style>
 <script type="module">import { startMathJax } from './_static/pretext/js/dist/mathjax_startup.js';
 startMathJax({
@@ -42,8 +44,8 @@ lang: "en-US",
 <meta name="twitter:description" content="From Practice to Theory">
 <meta property="og:description" content="From Practice to Theory">
 <meta name="twitter:card" content="summary">
-<script src="_static/pretext/js/jquery.min.js"></script><script src="_static/pretext/js/dist/pretext-core.js?v=2.56"></script><script src="_static/pretext/js/dist/pretext-read-aloud.js?v=2.56"></script><!--** eBookCongig is necessary to configure interactive       **-->
-<!--** Runestone components to run locally in reader's browser **-->
+<script src="_static/pretext/js/jquery.min.js"></script><script src="_static/pretext/js/dist/pretext-core.js?v=2.59"></script><script src="_static/pretext/js/dist/pretext-read-aloud.js?v=2.59"></script><!--** eBookConfig configures Runestone components to run      **-->
+<!--** locally in the reader's browser                         **-->
 <!--** No external communication:                              **-->
 <!--**     log level is 0, Runestone Services are disabled     **-->
 <script type="text/javascript">
@@ -54,24 +56,13 @@ eBookConfig.course = 'PTX_Course_Title_Here';
 eBookConfig.basecourse = 'PTX_Base_Course';
 eBookConfig.isLoggedIn = false;
 eBookConfig.email = '';
-eBookConfig.isInstructor = false;
 eBookConfig.logLevel = 0;
 eBookConfig.username = '';
-eBookConfig.readings = null;
-eBookConfig.activities = null;
-eBookConfig.downloadsEnabled = false;
-eBookConfig.allow_pairs = false;
 eBookConfig.enableScratchAC = false;
-eBookConfig.build_info = "";
-eBookConfig.python3 = null;
-eBookConfig.runestone_version = '8.4.6';
-eBookConfig.jobehost = '';
-eBookConfig.proxyuri_runs = '';
-eBookConfig.proxyuri_files = '';
-eBookConfig.enable_chatcodes =  false;
+eBookConfig.runestone_version = '8.4.8';
 </script>
 <!--*** Runestone Services ***-->
-<script src="_static/prefix-runtime.1efc9cb8a1f8a2d7.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.aca9c30d77eb9bbd.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.52ceae47a9e6e8ed.css">
+<script src="_static/prefix-runtime.192da8b8aa8af17e.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.e435badf01969432.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.7bf230f34dbe9689.css">
 <script src="_static/pretext/js/dist/lti_iframe_resizer.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
 </script>
 </head>
@@ -2910,29 +2901,29 @@ eBookConfig.enable_chatcodes =  false;
 <span class="codenumber">20.4</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Properties of Definite Integrals</span>
 </h4>
 <div>
-<a href="SECTIONDefiniteIntegral.html#EXAMPLEIntegralsAreNotAreas" class="internal" title="Example 20.4.0.1: Integrals Are Not Always Areas">Example 20.4.0.1</a> Integrals Are Not Always Areas</div>
+<a href="SECTIONDefiniteIntegral.html#PROBLEMDefIntProperties" class="internal" title="Problem 20.4.0.3: Properties of the Definite Integral">Problem 20.4.0.3</a> Properties of the Definite Integral</div>
 <div>
-<a href="SECTIONDefiniteIntegral.html#PROBLEMEvenOddPolys" class="internal" title="Problem 20.4.0.3">Problem 20.4.0.3</a> </div>
+<a href="SECTIONDefiniteIntegral.html#PROBLEMIntProp1ImpliesIntProp4" class="internal" title="Problem 20.4.0.4">Problem 20.4.0.4</a> </div>
 <div>
-<a href="SECTIONDefiniteIntegral.html#PROBLEMDefIntProperties" class="internal" title="Problem 20.4.0.6: Properties of the Definite Integral">Problem 20.4.0.6</a> Properties of the Definite Integral</div>
+<a href="SECTIONDefiniteIntegral.html#DRILLDefIntDrill1" class="internal" title="Drill 20.4.0.5">Drill 20.4.0.5</a> </div>
 <div>
-<a href="SECTIONDefiniteIntegral.html#PROBLEMIntProp1ImpliesIntProp4" class="internal" title="Problem 20.4.0.7">Problem 20.4.0.7</a> </div>
+<a href="SECTIONDefiniteIntegral.html#SECTIONDefiniteIntegral-15" class="internal" title="Example 20.4.0.6">Example 20.4.0.6</a> </div>
 <div>
-<a href="SECTIONDefiniteIntegral.html#DRILLDefIntDrill1" class="internal" title="Drill 20.4.0.8">Drill 20.4.0.8</a> </div>
+<a href="SECTIONDefiniteIntegral.html#EXAMPLEDefIntByParts1" class="internal" title="Example 20.4.0.7">Example 20.4.0.7</a> </div>
 <div>
-<a href="SECTIONDefiniteIntegral.html#SECTIONDefiniteIntegral-17" class="internal" title="Example 20.4.0.9">Example 20.4.0.9</a> </div>
+<a href="SECTIONDefiniteIntegral.html#SECTIONDefiniteIntegral-17" class="internal" title="Drill 20.4.0.8">Drill 20.4.0.8</a> </div>
 <div>
-<a href="SECTIONDefiniteIntegral.html#EXAMPLEDefIntByParts1" class="internal" title="Example 20.4.0.10">Example 20.4.0.10</a> </div>
+<a href="SECTIONDefiniteIntegral.html#PROBLEMDefIntProb1" class="internal" title="Problem 20.4.0.9">Problem 20.4.0.9</a> </div>
 <div>
-<a href="SECTIONDefiniteIntegral.html#SECTIONDefiniteIntegral-19" class="internal" title="Drill 20.4.0.11">Drill 20.4.0.11</a> </div>
+<a href="SECTIONDefiniteIntegral.html#SECTIONDefiniteIntegral-20" class="internal" title="Paragraphs: Even Functions, Odd Functions, and Fourier Series">Paragraphs </a> Even Functions, Odd Functions, and Fourier Series</div>
 <div>
-<a href="SECTIONDefiniteIntegral.html#PROBLEMDefIntProb1" class="internal" title="Problem 20.4.0.12">Problem 20.4.0.12</a> </div>
+<a href="SECTIONDefiniteIntegral.html#PROBLEMEvenFunctions" class="internal" title="Problem 20.4.0.10: Even Functions">Problem 20.4.0.10</a> Even Functions</div>
 <div>
-<a href="SECTIONDefiniteIntegral.html#PROBLEMSymAndAntiSymFunctions" class="internal" title="Problem 20.4.0.13">Problem 20.4.0.13</a> </div>
+<a href="SECTIONDefiniteIntegral.html#PROBLEMOddFunctions" class="internal" title="Problem 20.4.0.11: Odd Functions">Problem 20.4.0.11</a> Odd Functions</div>
 <div>
-<a href="SECTIONDefiniteIntegral.html#SECTIONDefiniteIntegral-23" class="internal" title="Paragraphs: Fourier Series">Paragraphs </a> Fourier Series</div>
+<a href="SECTIONDefiniteIntegral.html#SECTIONDefiniteIntegral-20-4" class="internal" title="Drill 20.4.0.12">Drill 20.4.0.12</a> </div>
 <div>
-<a href="SECTIONDefiniteIntegral.html#FourierSeriesProb" class="internal" title="Problem 20.4.0.15: Fourier Series">Problem 20.4.0.15</a> Fourier Series</div>
+<a href="SECTIONDefiniteIntegral.html#FourierSeriesProb" class="internal" title="Problem 20.4.0.14: Fourier Series">Problem 20.4.0.14</a> Fourier Series</div>
 <h4 class="heading hide-type" title="Section 21.1: The Buffon Needle Problem">
 <span class="codenumber">21.1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">The Buffon Needle Problem</span>
 </h4>
@@ -2950,9 +2941,11 @@ eBookConfig.enable_chatcodes =  false;
 <div>
 <a href="SECTIONAreasAndVolumes.html#EXAMPLEDistRateTime" class="internal" title="Example 21.2.1.2">Example 21.2.1.2</a> </div>
 <div>
-<a href="SECTIONAreasAndVolumes.html#AreasByIntegration-4" class="internal" title="Example 21.2.1.3">Example 21.2.1.3</a> </div>
+<a href="SECTIONAreasAndVolumes.html#EXAMPLEDistRateTime-1-2-5" class="internal" title="Paragraphs: Something To Think About">Paragraphs </a> Something To Think About</div>
 <div>
-<a href="SECTIONAreasAndVolumes.html#EXAMPLEParabolicSection" class="internal" title="Example 21.2.1.5">Example 21.2.1.5</a> </div>
+<a href="SECTIONAreasAndVolumes.html#AreasByIntegration-6" class="internal" title="Example 21.2.1.4">Example 21.2.1.4</a> </div>
+<div>
+<a href="SECTIONAreasAndVolumes.html#EXAMPLEParabolicSection" class="internal" title="Example 21.2.1.6">Example 21.2.1.6</a> </div>
 <div>
 <a href="SECTIONAreasAndVolumes.html#PROBLEMParabSect" class="internal" title="Problem 21.2.1.9">Problem 21.2.1.9</a> </div>
 <div>
@@ -2960,11 +2953,11 @@ eBookConfig.enable_chatcodes =  false;
 <div>
 <a href="SECTIONAreasAndVolumes.html#EXAMPLEParabSectionHoriz" class="internal" title="Example 21.2.1.12">Example 21.2.1.12</a> </div>
 <div>
-<a href="SECTIONAreasAndVolumes.html#AreasByIntegration-10" class="internal" title="Problem 21.2.1.14">Problem 21.2.1.14</a> </div>
+<a href="SECTIONAreasAndVolumes.html#AreasByIntegration-12" class="internal" title="Problem 21.2.1.14">Problem 21.2.1.14</a> </div>
 <div>
 <a href="SECTIONAreasAndVolumes.html#EXAMPLEAreaExam3" class="internal" title="Example 21.2.1.15">Example 21.2.1.15</a> </div>
 <div>
-<a href="SECTIONAreasAndVolumes.html#AreasByIntegration-12" class="internal" title="Drill 21.2.1.17">Drill 21.2.1.17</a> </div>
+<a href="SECTIONAreasAndVolumes.html#AreasByIntegration-14" class="internal" title="Drill 21.2.1.17">Drill 21.2.1.17</a> </div>
 <div>
 <a href="SECTIONAreasAndVolumes.html#SUBSUBSECTIONEltVolumes-9" class="internal" title="Problem 21.2.2.1">Problem 21.2.2.1</a> </div>
 <div>

@@ -1895,16 +1895,16 @@ dl.description-list dl dd {
   margin-left: 12ex;
 }
 @media screen and (max-width: 480px) {
-  dl.description-list dt,
-  dl.description-list.narrow dt {
+  dl.description-list:not(:where(.printout *)) dt,
+  dl.description-list.narrow:not(:where(.printout *)) dt {
     float: none;
     margin-left: 0;
     text-align: left;
     width: 25ex;
   }
-  dl.description-list dd,
-  dl.description-list.narrow dd,
-  dl.description-list.wide dd {
+  dl.description-list:not(:where(.printout *)) dd,
+  dl.description-list.narrow:not(:where(.printout *)) dd,
+  dl.description-list.wide:not(:where(.printout *)) dd {
     margin-top: 0.5em;
     margin-left: 3em;
     max-width: calc(100% - 3em);
@@ -2030,16 +2030,16 @@ article > .heading + * {
   position: absolute;
 }
 @media screen and (max-width: 480px) {
-  section > .heading {
+  section:not(:where(.printout, .printout *)) > .heading {
     font-size: 1.5em;
     line-height: 1.33em;
     margin-top: 1em;
   }
-  section section > .heading {
+  section section:not(:where(.printout, .printout *)) > .heading {
     font-size: 1.3em;
     line-height: 1.15em;
   }
-  section section section > .heading {
+  section section section:not(:where(.printout, .printout *)) > .heading {
     font-size: 1.15em;
     line-height: 1em;
   }
@@ -2081,6 +2081,10 @@ a[href^="mailto:"] {
   color: var(--link-alt-active-text-color);
   background-color: var(--link-alt-active-background);
   font-weight: bold;
+}
+.ptx-content a.internal code.code-inline,
+.ptx-content a.xref code.code-inline {
+  color: inherit;
 }
 .ptx-content table {
   border-spacing: 0;
@@ -2601,12 +2605,9 @@ img.contained {
   font-size: 0.9em;
 }
 .image-box img,
-.image-box svg {
+.image-box svg.ptx-embedded-svg,
+.image-box .ChemAccess-element svg {
   background: var(--ptx-image-bg);
-}
-.image-box .mermaid > svg,
-.image-box .ptx-mermaid-dialog > svg {
-  background: none;
 }
 .image-description summary {
   list-style: none;
@@ -2957,9 +2958,6 @@ mjx-container {
 .displaymath mjx-container[jax=CHTML][display=true] {
   margin: 0 0 0 0;
   padding-top: 0.3em;
-}
-.process-math mjx-container svg {
-  background: none;
 }
 [data-knowl] > mjx-mrow .TEX-I {
   font-family: MJXZERO !important;
