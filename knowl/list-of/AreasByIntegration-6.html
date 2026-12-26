@@ -30,14 +30,16 @@
 <div class="para logical">
 <div class="para">Clearly the area beneath the curve between 8AM and 8PM represents the total number of guests who entered the park that day. That area is given by the integral:</div>
 <div class="displaymath process-math">
-\begin{equation*}
-\int_{t=8\text{AM}}^{8\text{PM}}G_r(t))\dx{t}.
-\end{equation*}
+\begin{gather}
+\int_{t=8\text{AM}}^{8\text{PM}}G_r(t))\dx{t}.\tag{21.2}
+\end{gather}
 </div>
 <div class="para">Since we do not have a formula for <span class="process-math">\(G_r(t) \)</span> we do not (yet)   have any way to compute the total number of guests who entered the park that day.</div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#AreasByIntegration-6-1-1-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div> 
 <div class="para">However, if we knew the value of <span class="process-math">\(G_r(t) \)</span> at several times throughout the day (for instance by having someon count the number of entries during a short interval) we could compute a reasonable estimate using the Monte Carlo Method, or any of several methods we will discuss in <code class="code-inline tex2jax_ignore">[provisional cross-reference: Numerical Methods]</code>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#AreasByIntegration-6-1-1-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para">Finally, notice the indices <a href="SECTIONAreasAndVolumes.html#AreasByIntegration-6-1-1-3-1" class="internal" title="Equation 21.2">equation (21.2)</a>.  This probably looks “wrong” in some vague sense to indicate the start and stop times using clock times this way. But is it? The indices on an integral indicate where to begin and where to end summing up differentials and the indices on this integral do exactly that. But these are not numbers that can be plugged directly into the antiderivative. To do that we need to choose a start time and the indices need to measure time from that point.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#AreasByIntegration-6-1-1-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Task 21.2.1.4.a"><a tabindex="-1" href="#AreasByIntegration-6-1" title="Copy heading and permalink for Task 21.2.1.4.a" aria-label="Copy heading and permalink for Task 21.2.1.4.a">🔗</a></div>
 </article><div class="autopermalink" aria-hidden="true" data-description="Example 21.2.1.4"><a tabindex="-1" href="#AreasByIntegration-6" title="Copy heading and permalink for Example 21.2.1.4" aria-label="Copy heading and permalink for Example 21.2.1.4">🔗</a></div>
