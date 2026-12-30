@@ -26,6 +26,7 @@
 @counter-style ptx-marker-3 { system: extends lower-alpha; prefix: '('; suffix: ') '; }
 @counter-style ptx-marker-4 { system: extends upper-roman; prefix: '('; suffix: ') '; }
 @counter-style ptx-marker-5 { system: extends lower-roman; prefix: '('; suffix: ')  '; }
+@counter-style ptx-marker-6 { system: extends decimal; prefix: '(('; suffix: ')) '; }
 </style>
 <script type="module">import { startMathJax } from './_static/pretext/js/dist/mathjax_startup.js';
 startMathJax({
@@ -1145,9 +1146,9 @@ y\amp{}=\sqrt{4-x}.
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#EXAMPLEParabSectionHoriz-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="EXAMPLEParabSectionHoriz-2">A diagram of the essential features of this problem is given below. In the future you will be expected to provide your own.  In all of mathematics there is nothing quite as useful as an aid to both understanding and calculation as a visual representation, however crude, of the problem you are working on. Always sketch your problem and label it appropriately.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#EXAMPLEParabSectionHoriz-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="EXAMPLEParabSectionHoriz-2">A diagram of the essential features of this problem is given below. In all of mathematics there is nothing quite as useful as an aid to both understanding and calculation as a visual representation, however crude, of the problem you are working on. Always sketch your problem and label it appropriately.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#EXAMPLEParabSectionHoriz-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<figure class="figure figure-like" id="FIGUREDefIntPiecewise"><div class="image-box" style="width: 70%; margin-left: 15%; margin-right: 15%;"><img src="external/IC/AreaExample1.png" class="contained"></div>
+<figure class="figure figure-like" id="FIGUREDefIntPiecewise"><div class="image-box" style="width: 70%; margin-left: 15%; margin-right: 15%;"><img src="external/IC/AreaExample1-1.png" class="contained"></div>
 <figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.1.13<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 21.2.1.13"><a tabindex="-1" href="#FIGUREDefIntPiecewise" title="Copy heading and permalink for Figure 21.2.1.13" aria-label="Copy heading and permalink for Figure 21.2.1.13">🔗</a></div></figcaption>
 </figure>
 <div class="para logical" id="EXAMPLEParabSectionHoriz-4">
@@ -1227,7 +1228,7 @@ x\amp{}=\frac{5\pi}{4}
 <div class="para">as seen in <a href="SECTIONAreasAndVolumes.html#FIGURESinCosArea" class="internal" title="Figure 21.2.1.16">Figure 21.2.1.16</a>.</div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#EXAMPLEAreaExam3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<figure class="figure figure-like" id="FIGURESinCosArea"><div class="image-box" style="width: 70%; margin-left: 15%; margin-right: 15%;"><img src="external/IC/SinCosArea.png" class="contained" alt="Graphs of the sine of x and cosine of x"></div>
+<figure class="figure figure-like" id="FIGURESinCosArea"><div class="image-box" style="width: 70%; margin-left: 15%; margin-right: 15%;"><img src="external/IC/SinCosArea-1.png" class="contained" alt="Graphs of the sine of x and cosine of x"></div>
 <figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.1.16<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Computing the area between <span class="process-math">\(\sin(x) \)</span> and <span class="process-math">\(\cos(x)\)</span><div class="autopermalink" aria-hidden="true" data-description="Figure 21.2.1.16"><a tabindex="-1" href="#FIGURESinCosArea" title="Copy heading and permalink for Figure 21.2.1.16" aria-label="Copy heading and permalink for Figure 21.2.1.16">🔗</a></div></figcaption>
 </figure>
 <div class="para" id="EXAMPLEAreaExam3-4">                       While in principle it is possible to use horizontally oriented differential rectangles here it should be clear that this will be much harder than summing in the <span class="process-math">\(x\)</span> direction. For all practical purposes there really is no other choice.  So, we’ll use a vertically oriented rectangles.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#EXAMPLEAreaExam3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
@@ -1276,222 +1277,298 @@ x\amp{}=\frac{5\pi}{4}
 <h3 class="heading hide-type">
 <span class="type">Subsubsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Elementary Volumes</span>
 </h3>
-<div class="para" id="SUBSUBSECTIONEltVolumes-2">The following is a photograph of Problem 14 from the <span class="booktitle">Moscow Mathematical Papyrus,</span> an Egyptian mathematical papyrus from around 1850 BC which currently resides in the Pushkin Museum of Fine Arts.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<details id="SUBSUBSECTIONEltVolumes-2" class="aside aside-like born-hidden-knowl"><summary class="knowl__link"><h4 class="heading">
+<span class="type">Aside<span class="colon heading-divison-mark heading-divison-mark__colon">:</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Notes to self.</span>
+</h4></summary>
+<aside class="aside aside-like knowl__content">
+<div class="para" id="SUBSUBSECTIONEltVolumes-2-2">
+<em class="alert">The situation.</em> A uniform elastic cord of unstretched length L hangs from a ceiling with nothing attached to the bottom. It stretches under its own weight, and we want the elastic energy stored in it.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="image-box" style="width: 70%; margin-left: 15%; margin-right: 15%;"><img src="external/IC/RhindPapyrus.png" class="contained"></div>
-<div class="para" id="SUBSUBSECTIONEltVolumes-4">The problem is to find the volume of a truncated pyramid (also called a frustum) whose height is <span class="process-math">\(6\text{,}\)</span> whose base is a square of side <span class="process-math">\(4\)</span> and whose top is a square with side <span class="process-math">\(2\text{.}\)</span>  The solution translates as follows.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<blockquote class="blockquote" id="SUBSUBSECTIONEltVolumes-5">
-<div class="para logical" id="SUBSUBSECTIONEltVolumes-5-1">
-<ul class="disc" id="SUBSUBSECTIONEltVolumes-5-1-1">
-<li id="SUBSUBSECTIONEltVolumes-5-1-1-1">
-<div class="para" id="p-derived-SUBSUBSECTIONEltVolumes-5-1-1-1">You are to square <span class="process-math">\(4\text{,}\)</span> result <span class="process-math">\(16\text{.}\)</span>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-5-1-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+<div class="para logical" id="SUBSUBSECTIONEltVolumes-2-3">
+<div class="para">
+<em class="alert">Variables</em> <span class="process-math">\(x\)</span> is the distance from the bottom end, measured along the unstretched cord, so <span class="process-math">\(0 \le{} x \le{} L\text{.}\)</span> <span class="process-math">\(w\)</span> is the weight per unit length. <span class="process-math">\(K\)</span> is the cord’s stretching stiffness: tension divided by fractional stretch. It depends on material and thickness (in engineering terms, <span class="process-math">\(K = EA\)</span>).</div>
+<ol class="decimal cols1 multicolumn" style="list-style: ptx-marker-6;" id="SUBSUBSECTIONEltVolumes-2-3-7">
+<li id="SUBSUBSECTIONEltVolumes-2-3-7-1">
+<div class="para" id="p-derived-SUBSUBSECTIONEltVolumes-2-3-7-1">Step 1: Tension. Cut the cord at position x. The piece below the cut has length x and weight wx. It is at rest, so the tension at the cut must support exactly that weight:<div class="displaymath process-math" id="SUBSUBSECTIONEltVolumes-2-3-7-1-1">
+\begin{equation*}
+T(x)=wx
+\end{equation*}
+</div>The tension is zero at the bottom and wL at the ceiling.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-2-3-7-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
 </li>
-<li id="SUBSUBSECTIONEltVolumes-5-1-1-2">
-<div class="para" id="p-derived-SUBSUBSECTIONEltVolumes-5-1-1-2">You are to double <span class="process-math">\(4\text{,}\)</span> result <span class="process-math">\(8\text{.}\)</span>
+<li id="SUBSUBSECTIONEltVolumes-2-3-7-2">
+<div class="para" id="p-derived-SUBSUBSECTIONEltVolumes-2-3-7-2">Step 2: Stretch of a small piece. Take a short piece of length dx at position x. Its tension is essentially constant, T(x). Hooke’s law says its fractional stretch is T/K, so it gets longer by<div class="displaymath process-math" id="SUBSUBSECTIONEltVolumes-2-3-7-2-1">
+\begin{equation*}
+ds=\frac{T(x)}{K}\,dx
+\end{equation*}
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-5-1-1-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
-</li>
-<li id="SUBSUBSECTIONEltVolumes-5-1-1-3">
-<div class="para" id="p-derived-SUBSUBSECTIONEltVolumes-5-1-1-3">You are to square <span class="process-math">\(2\text{,}\)</span> result <span class="process-math">\(4\text{.}\)</span>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-5-1-1-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-2-3-7-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
 </li>
-<li id="SUBSUBSECTIONEltVolumes-5-1-1-4">
-<div class="para" id="p-derived-SUBSUBSECTIONEltVolumes-5-1-1-4">You are to add the <span class="process-math">\(16\text{,}\)</span> the <span class="process-math">\(8\text{,}\)</span> and the <span class="process-math">\(4\text{,}\)</span> result <span class="process-math">\(28\text{.}\)</span>
+<li id="SUBSUBSECTIONEltVolumes-2-3-7-3">
+<div class="para" id="p-derived-SUBSUBSECTIONEltVolumes-2-3-7-3">Step 3: Energy of that piece. As with any spring, the energy is ½ × tension × stretch:<div class="displaymath process-math" id="SUBSUBSECTIONEltVolumes-2-3-7-3-1">
+\begin{equation*}
+dU=\tfrac12\,T(x)\,ds=\frac{T(x)^2}{2K}\,dx
+\end{equation*}
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-5-1-1-4" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
-</li>
-<li id="SUBSUBSECTIONEltVolumes-5-1-1-5">
-<div class="para" id="p-derived-SUBSUBSECTIONEltVolumes-5-1-1-5">You are to take a third of <span class="process-math">\(6\text{,}\)</span> result <span class="process-math">\(2\text{.}\)</span>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-5-1-1-5" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 3"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-2-3-7-3" title="Copy heading and permalink for Item 3" aria-label="Copy heading and permalink for Item 3">🔗</a></div>
 </li>
-<li id="SUBSUBSECTIONEltVolumes-5-1-1-6">
-<div class="para" id="p-derived-SUBSUBSECTIONEltVolumes-5-1-1-6">You are to take <span class="process-math">\(28\)</span> twice, result <span class="process-math">\(56\text{.}\)</span>
+<li id="SUBSUBSECTIONEltVolumes-2-3-7-4">
+<div class="para" id="p-derived-SUBSUBSECTIONEltVolumes-2-3-7-4">Step 4: Add up the pieces.<div class="displaymath process-math" id="SUBSUBSECTIONEltVolumes-2-3-7-4-1">
+\begin{equation*}
+U=\frac1{2K}\int_0^L (wx)^2\,dx=\frac{w^2L^3}{6K}
+\end{equation*}
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-5-1-1-6" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 4"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-2-3-7-4" title="Copy heading and permalink for Item 4" aria-label="Copy heading and permalink for Item 4">🔗</a></div>
 </li>
-<li id="SUBSUBSECTIONEltVolumes-5-1-1-7">
-<div class="para" id="p-derived-SUBSUBSECTIONEltVolumes-5-1-1-7">See it (the volume) is <span class="process-math">\(56\text{.}\)</span>  You will find it right.</div>
-<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-5-1-1-7" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="SUBSUBSECTIONEltVolumes-2-4">
+<em class="alert">Volume interpretation.</em> At each x, draw a square of side T(x) = wx. These squares form a pyramid with base side wL and height L, so its volume is ⅓(wL)²L. The energy is that volume divided by 2K.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-2-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="SUBSUBSECTIONEltVolumes-2-5">
+<em class="alert">Sample numbers.</em> Take L = 2 m, a mass of 0.4 kg (so w ≈ 1.96 N/m) and K = 20 N. The tension at the top is 3.92 N, the total stretch is about 0.20 m and the stored elastic energy is about 0.26 J.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-2-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="SUBSUBSECTIONEltVolumes-2-6">
+<em class="alert">Assumptions.</em> The cord is uniform, at rest and obeys Hooke’s law. This is the elastic energy only, not the change in gravitational potential energy.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-2-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</aside></details>
+<article class="example example-like" id="SUBSUBSECTIONEltVolumes-3"><h4 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.1</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h4>
+<div class="introduction" id="SUBSUBSECTIONEltVolumes-3-1">
+<div class="para" id="SUBSUBSECTIONEltVolumes-3-1-1">As with area we are rarely interested in computing a volume for its own sake. These two examples show how we can geometrically visualize more abstract problems.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+</div>
+<article class="task exercise-like" id="SUBSUBSECTIONEltVolumes-3-2"><h5 class="heading">
+<span class="codenumber">(a)</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">A Suspended Cable.</span>
+</h5>
+<div class="para" id="SUBSUBSECTIONEltVolumes-3-2-2-1">Consider a cable suspended  by one end from a fixed beam and unconstrained at the bottom, as in <a href="SECTIONAreasAndVolumes.html#FIGUREHangingCord" class="internal" title="Figure 21.2.2.2">Figure 21.2.2.2</a>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-3-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<figure class="figure figure-like" id="FIGUREHangingCord"><div class="image-box" style="width: 55%; margin-left: 22.5%; margin-right: 22.5%;"><img src="external/IC/HangingCord.png" class="contained"></div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.2<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 21.2.2.2"><a tabindex="-1" href="#FIGUREHangingCord" title="Copy heading and permalink for Figure 21.2.2.2" aria-label="Copy heading and permalink for Figure 21.2.2.2">🔗</a></div></figcaption>
+</figure><div class="autopermalink" aria-hidden="true" data-description="Task 21.2.2.1.a: A Suspended Cable"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-3-2" title="Copy heading and permalink for Task 21.2.2.1.a: A Suspended Cable" aria-label="Copy heading and permalink for Task 21.2.2.1.a: A Suspended Cable">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Example 21.2.2.1"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-3" title="Copy heading and permalink for Example 21.2.2.1" aria-label="Copy heading and permalink for Example 21.2.2.1">🔗</a></div>
+</article>
+<div class="para" id="SUBSUBSECTIONEltVolumes-4">The following is a photograph of Problem 14 from the <a class="external" href="https://mathshistory.st-andrews.ac.uk/HistTopics/Egyptian_papyri/" target="_blank">Moscow Mathematical Papyrus</a>, an Egyptian mathematical papyrus from around 1850 BC which currently resides in the Pushkin Museum of Fine Arts.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="image-box" style="width: 70%; margin-left: 15%; margin-right: 15%;"><img src="external/IC/MoscowPapyrus.png" class="contained"></div>
+<div class="para" id="SUBSUBSECTIONEltVolumes-6">The problem is to find the volume of a truncated pyramid (also called a frustum) whose height is <span class="process-math">\(6\text{,}\)</span> whose base is a square of side <span class="process-math">\(4\)</span> and whose top is a square with side <span class="process-math">\(2\text{.}\)</span>  The solution translates as follows.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<blockquote class="blockquote" id="SUBSUBSECTIONEltVolumes-7">
+<div class="para logical" id="SUBSUBSECTIONEltVolumes-7-1">
+<ul class="disc" id="SUBSUBSECTIONEltVolumes-7-1-1">
+<li id="SUBSUBSECTIONEltVolumes-7-1-1-1">
+<div class="para" id="p-derived-SUBSUBSECTIONEltVolumes-7-1-1-1">You are to square <span class="process-math">\(4\text{,}\)</span> result <span class="process-math">\(16\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-7-1-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="SUBSUBSECTIONEltVolumes-7-1-1-2">
+<div class="para" id="p-derived-SUBSUBSECTIONEltVolumes-7-1-1-2">You are to double <span class="process-math">\(4\text{,}\)</span> result <span class="process-math">\(8\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-7-1-1-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="SUBSUBSECTIONEltVolumes-7-1-1-3">
+<div class="para" id="p-derived-SUBSUBSECTIONEltVolumes-7-1-1-3">You are to square <span class="process-math">\(2\text{,}\)</span> result <span class="process-math">\(4\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-7-1-1-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="SUBSUBSECTIONEltVolumes-7-1-1-4">
+<div class="para" id="p-derived-SUBSUBSECTIONEltVolumes-7-1-1-4">You are to add the <span class="process-math">\(16\text{,}\)</span> the <span class="process-math">\(8\text{,}\)</span> and the <span class="process-math">\(4\text{,}\)</span> result <span class="process-math">\(28\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-7-1-1-4" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="SUBSUBSECTIONEltVolumes-7-1-1-5">
+<div class="para" id="p-derived-SUBSUBSECTIONEltVolumes-7-1-1-5">You are to take a third of <span class="process-math">\(6\text{,}\)</span> result <span class="process-math">\(2\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-7-1-1-5" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="SUBSUBSECTIONEltVolumes-7-1-1-6">
+<div class="para" id="p-derived-SUBSUBSECTIONEltVolumes-7-1-1-6">You are to take <span class="process-math">\(28\)</span> twice, result <span class="process-math">\(56\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-7-1-1-6" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="SUBSUBSECTIONEltVolumes-7-1-1-7">
+<div class="para" id="p-derived-SUBSUBSECTIONEltVolumes-7-1-1-7">See it (the volume) is <span class="process-math">\(56\text{.}\)</span>  You will find it right.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-7-1-1-7" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
 </ul>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-5-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-7-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Quotation"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-5" title="Copy heading and permalink for Quotation" aria-label="Copy heading and permalink for Quotation">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Quotation"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-7" title="Copy heading and permalink for Quotation" aria-label="Copy heading and permalink for Quotation">🔗</a></div>
 </blockquote>
-<div class="para logical" id="SUBSUBSECTIONEltVolumes-6">
+<div class="para logical" id="SUBSUBSECTIONEltVolumes-8">
 <div class="para">In modern terms, the volume is given by</div>
-<div class="displaymath process-math" id="SUBSUBSECTIONEltVolumes-6-1">
+<div class="displaymath process-math" id="SUBSUBSECTIONEltVolumes-8-1">
 \begin{equation*}
 \frac{1}{3}\cdot
 6\cdot \left(4^2+2\cdot 4+2^2\right)=56
 \end{equation*}
 </div>
 <div class="para">which is the correct answer.</div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para logical" id="SUBSUBSECTIONEltVolumes-7">
+<div class="para logical" id="SUBSUBSECTIONEltVolumes-9">
 <div class="para">Mathematics historians believe that Egyptians, among other early civilizations, knew the general formula for the volume of a truncated pyramid of height <span class="process-math">\(h\)</span> and square bases whose sides are <span class="process-math">\(a\)</span> and <span class="process-math">\(b\text{,}\)</span>
 </div>
-<div class="displaymath process-math" id="SUBSUBSECTIONEltVolumes-7-4">
+<div class="displaymath process-math" id="SUBSUBSECTIONEltVolumes-9-4">
 \begin{equation*}
 \text{volume}=\frac{1}{3}h\left(a^2+ab+b^2\right)
 \end{equation*}
 </div>
 <div class="para">though it would not have been written in such a modern, general form.</div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-9" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="SUBSUBSECTIONEltVolumes-8">Mathematics historians are led to believe that Egyptians and other early civilizations also knew the related formula for the volume of a pyramid with height <span class="process-math">\(h\)</span> and a square base with side <span class="process-math">\(b\text{,}\)</span> <span class="process-math">\(volume=\frac{1}{3}hb^2\text{.}\)</span>  That being said, historians do not know exactly how either of these formulas were obtained.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="SUBSUBSECTIONEltVolumes-10">Mathematics historians are led to believe that Egyptians and other early civilizations also knew the related formula for the volume of a pyramid with height <span class="process-math">\(h\)</span> and a square base with side <span class="process-math">\(b\text{,}\)</span> <span class="process-math">\(volume=\frac{1}{3}hb^2\text{.}\)</span>  That being said, historians do not know exactly how either of these formulas were obtained.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-10" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<article class="exercise exercise-like" id="SUBSUBSECTIONEltVolumes-9"><h4 class="heading">
-<span class="type">Problem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.1</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+<article class="exercise exercise-like" id="SUBSUBSECTIONEltVolumes-11"><h4 class="heading">
+<span class="type">Problem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.3</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
 </h4>
-<div class="para" id="SUBSUBSECTIONEltVolumes-9-1">How does the formula for the volume of pyramid follow from the formula for the volume of a truncated pyramid?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-9-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="SUBSUBSECTIONEltVolumes-11-1">How does the formula for the volume of pyramid follow from the formula for the volume of a truncated pyramid?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-11-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Problem 21.2.2.1"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-9" title="Copy heading and permalink for Problem 21.2.2.1" aria-label="Copy heading and permalink for Problem 21.2.2.1">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Problem 21.2.2.3"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-11" title="Copy heading and permalink for Problem 21.2.2.3" aria-label="Copy heading and permalink for Problem 21.2.2.3">🔗</a></div>
 </article>
-<div class="para" id="SUBSUBSECTIONEltVolumes-10">Also, one can use the formula for the volume of a pyramid to obtain the formula for the volume of a truncated pyramid as suggested by the Moscow Papyrus.  With that in mind, consider the side view of a truncated pyramid with height <span class="process-math">\(h\)</span> and base sides <span class="process-math">\(a\)</span> and <span class="process-math">\(b\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-10" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="SUBSUBSECTIONEltVolumes-12">Also, one can use the formula for the volume of a pyramid to obtain the formula for the volume of a truncated pyramid as suggested by the Moscow Papyrus.  With that in mind, consider the side view of a truncated pyramid with height <span class="process-math">\(h\)</span> and base sides <span class="process-math">\(a\)</span> and <span class="process-math">\(b\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-12" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="image-box" style="width: 60%; margin-left: 20%; margin-right: 20%;"><img src="external/IC/TruncPyr1.png" class="contained" alt="A truncated triangle with height=h, base=b, and top=a."></div>
-<div class="para" id="SUBSUBSECTIONEltVolumes-12">If one were to fill in the top of the pyramid that was chopped off<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-12" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="SUBSUBSECTIONEltVolumes-14">If one were to fill in the top of the pyramid that was chopped off<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-14" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="image-box" style="width: 60%; margin-left: 20%; margin-right: 20%;"><img src="external/IC/TruncPyr2.png" class="contained"></div>
-<div class="para logical" id="SUBSUBSECTIONEltVolumes-14">
+<div class="para logical" id="SUBSUBSECTIONEltVolumes-16">
 <div class="para">If the formula for the volume of a pyramid is correct, then the volume of the truncated pyramid would be</div>
-<div class="displaymath process-math" id="SUBSUBSECTIONEltVolumes-14-1">
+<div class="displaymath process-math" id="SUBSUBSECTIONEltVolumes-16-1">
 \begin{equation*}
 \frac{1}{3}\left(x+h\right)b^2-\frac{1}{3}xa^2
 \end{equation*}
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-14" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-16" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<article class="exercise exercise-like" id="SUBSUBSECTIONEltVolumes-15"><h4 class="heading">
-<span class="type">Problem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.2</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+<article class="exercise exercise-like" id="SUBSUBSECTIONEltVolumes-17"><h4 class="heading">
+<span class="type">Problem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.4</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
 </h4>
-<div class="para logical" id="SUBSUBSECTIONEltVolumes-15-1-1">
+<div class="para logical" id="SUBSUBSECTIONEltVolumes-17-1-1">
 <div class="para">Use similar triangles to determine <span class="process-math">\(x\)</span> in terms of <span class="process-math">\(a,\
 b,\ \)</span>and <span class="process-math">\(h\)</span> and use this to obtain the formula for the volume of the truncated pyramid</div>
-<div class="displaymath process-math" id="SUBSUBSECTIONEltVolumes-15-1-1-4">
+<div class="displaymath process-math" id="SUBSUBSECTIONEltVolumes-17-1-1-4">
 \begin{equation*}
 \frac{1}{3}h\left(a^2+ab+b^2\right)
 \end{equation*}
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-15-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-17-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="solutions">
-<details id="SUBSUBSECTIONEltVolumes-15-2" class="hint solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Hint</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<details id="SUBSUBSECTIONEltVolumes-17-2" class="hint solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Hint</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
 <div class="hint solution-like knowl__content">
-<div class="para" id="SUBSUBSECTIONEltVolumes-15-2-1">At some point you will need to utilize the identity <span class="process-math">\(\frac{A^3-B^3}{A-B}=A^2+AB+B^2\text{.}\)</span>  Verify that this is correct and keep it in mind.  You will be using this later.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-15-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="SUBSUBSECTIONEltVolumes-17-2-1">At some point you will need to utilize the identity <span class="process-math">\(\frac{A^3-B^3}{A-B}=A^2+AB+B^2\text{.}\)</span>  Verify that this is correct and keep it in mind.  You will be using this later.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-17-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Hint 21.2.2.2.1"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-15-2" title="Copy heading and permalink for Hint 21.2.2.2.1" aria-label="Copy heading and permalink for Hint 21.2.2.2.1">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Hint 21.2.2.4.1"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-17-2" title="Copy heading and permalink for Hint 21.2.2.4.1" aria-label="Copy heading and permalink for Hint 21.2.2.4.1">🔗</a></div>
 </div></details>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Problem 21.2.2.2"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-15" title="Copy heading and permalink for Problem 21.2.2.2" aria-label="Copy heading and permalink for Problem 21.2.2.2">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Problem 21.2.2.4"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-17" title="Copy heading and permalink for Problem 21.2.2.4" aria-label="Copy heading and permalink for Problem 21.2.2.4">🔗</a></div>
 </article>
-<div class="para logical" id="SUBSUBSECTIONEltVolumes-16">
+<div class="para logical" id="SUBSUBSECTIONEltVolumes-18">
 <div class="para">There are questions which remain:</div>
-<ol class="lower-roman" style="list-style: ptx-marker-1;" id="SUBSUBSECTIONEltVolumes-16-1">
-<li id="SUBSUBSECTIONEltVolumes-16-1-1">
-<div class="para" id="p-derived-SUBSUBSECTIONEltVolumes-16-1-1">Is the formula for the volume of a pyramid correct?</div>
-<div class="autopermalink" aria-hidden="true" data-description="Item i"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-16-1-1" title="Copy heading and permalink for Item i" aria-label="Copy heading and permalink for Item i">🔗</a></div>
+<ol class="lower-roman" style="list-style: ptx-marker-1;" id="SUBSUBSECTIONEltVolumes-18-1">
+<li id="SUBSUBSECTIONEltVolumes-18-1-1">
+<div class="para" id="p-derived-SUBSUBSECTIONEltVolumes-18-1-1">Is the formula for the volume of a pyramid correct?</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item i"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-18-1-1" title="Copy heading and permalink for Item i" aria-label="Copy heading and permalink for Item i">🔗</a></div>
 </li>
-<li id="SUBSUBSECTIONEltVolumes-16-1-2">
-<div class="para" id="p-derived-SUBSUBSECTIONEltVolumes-16-1-2">Do the same ideas work for other shapes such as a cone or a pyramid with a more general base?</div>
-<div class="autopermalink" aria-hidden="true" data-description="Item ii"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-16-1-2" title="Copy heading and permalink for Item ii" aria-label="Copy heading and permalink for Item ii">🔗</a></div>
+<li id="SUBSUBSECTIONEltVolumes-18-1-2">
+<div class="para" id="p-derived-SUBSUBSECTIONEltVolumes-18-1-2">Do the same ideas work for other shapes such as a cone or a pyramid with a more general base?</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item ii"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-18-1-2" title="Copy heading and permalink for Item ii" aria-label="Copy heading and permalink for Item ii">🔗</a></div>
 </li>
-<li id="SUBSUBSECTIONEltVolumes-16-1-3">
-<div class="para" id="p-derived-SUBSUBSECTIONEltVolumes-16-1-3">What would these formulas look like?</div>
-<div class="autopermalink" aria-hidden="true" data-description="Item iii"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-16-1-3" title="Copy heading and permalink for Item iii" aria-label="Copy heading and permalink for Item iii">🔗</a></div>
+<li id="SUBSUBSECTIONEltVolumes-18-1-3">
+<div class="para" id="p-derived-SUBSUBSECTIONEltVolumes-18-1-3">What would these formulas look like?</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item iii"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-18-1-3" title="Copy heading and permalink for Item iii" aria-label="Copy heading and permalink for Item iii">🔗</a></div>
 </li>
 </ol>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-16" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-18" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="SUBSUBSECTIONEltVolumes-17">Ancient civilizations knew answers to these questions but did not necessarily explain how they were obtained.  We can only speculate what they did.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-17" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="SUBSUBSECTIONEltVolumes-19">Ancient civilizations knew answers to these questions but did not necessarily explain how they were obtained.  We can only speculate what they did.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-19" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="SUBSUBSECTIONEltVolumes-18">For example, if you use the following cone to fill the corresponding cylinder, it seems that it takes three cones to fill the cylinder.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-18" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="SUBSUBSECTIONEltVolumes-20">For example, if you use the following cone to fill the corresponding cylinder, it seems that it takes three cones to fill the cylinder.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-20" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <figure class="figure figure-like" id="ConeAndCyl"><div class="image-box" style="width: 50%; margin-left: 25%; margin-right: 25%;"><img src="external/IC/ConeCyl.png" class="contained" alt="A cone and cylinder of the same height."></div>
-<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.3<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 21.2.2.3"><a tabindex="-1" href="#ConeAndCyl" title="Copy heading and permalink for Figure 21.2.2.3" aria-label="Copy heading and permalink for Figure 21.2.2.3">🔗</a></div></figcaption>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.5<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 21.2.2.5"><a tabindex="-1" href="#ConeAndCyl" title="Copy heading and permalink for Figure 21.2.2.5" aria-label="Copy heading and permalink for Figure 21.2.2.5">🔗</a></div></figcaption>
 </figure>
-<div class="para" id="SUBSUBSECTIONEltVolumes-20">This would lead one to guess that the volume of a cone is <span class="process-math">\(\frac{1}{3}\)</span> the height times the area of the base.  This coincides with our formula for the volume of a square based pyramid.  Could it be that the volume of a cone with an arbitrary shape for the base be <span class="process-math">\(\frac{1}{3}\)</span> the height times the area of the base as well?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-20" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="SUBSUBSECTIONEltVolumes-22">This would lead one to guess that the volume of a cone is <span class="process-math">\(\frac{1}{3}\)</span> the height times the area of the base.  This coincides with our formula for the volume of a square based pyramid.  Could it be that the volume of a cone with an arbitrary shape for the base be <span class="process-math">\(\frac{1}{3}\)</span> the height times the area of the base as well?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-22" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="SUBSUBSECTIONEltVolumes-21">Fortunately, we have integral calculus at our disposal to address these questions.  Keeping in mind our general strategy of applying a relatively simple formula on an infinitely small piece and then integrating (adding) these infinitely small quantities, we will need to look at volumes in a more simplistic and general way.  Take for example the volume of a rectangular box.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-21" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="SUBSUBSECTIONEltVolumes-23">Fortunately, we have integral calculus at our disposal to address these questions.  Keeping in mind our general strategy of applying a relatively simple formula on an infinitely small piece and then integrating (adding) these infinitely small quantities, we will need to look at volumes in a more simplistic and general way.  Take for example the volume of a rectangular box.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-23" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <figure class="figure figure-like" id="GenericRectangle"><div class="image-box" style="width: 50%; margin-left: 25%; margin-right: 25%;"><img src="external/IC/GenRect.png" class="contained" alt="A generic rectangle"></div>
-<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.4<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 21.2.2.4"><a tabindex="-1" href="#GenericRectangle" title="Copy heading and permalink for Figure 21.2.2.4" aria-label="Copy heading and permalink for Figure 21.2.2.4">🔗</a></div></figcaption>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.6<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 21.2.2.6"><a tabindex="-1" href="#GenericRectangle" title="Copy heading and permalink for Figure 21.2.2.6" aria-label="Copy heading and permalink for Figure 21.2.2.6">🔗</a></div></figcaption>
 </figure>
-<div class="para logical" id="SUBSUBSECTIONEltVolumes-23">
+<div class="para logical" id="SUBSUBSECTIONEltVolumes-25">
 <div class="para">You probably remember the volume of this box as length times width times height. Let’s restate the volume in this way</div>
-<div class="displaymath process-math" id="SUBSUBSECTIONEltVolumes-23-2">
+<div class="displaymath process-math" id="SUBSUBSECTIONEltVolumes-25-2">
 \begin{equation*}
 \text{Volume of a box} = \text{Area of a face} \times
 \text{Thickness} \text{.}
 \end{equation*}
 </div>
 <div class="para">The advantage of thinking this way is that it applies to more general objects. For example, the volume of the following circular cylinder and prism follow the same formula.</div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-23" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-25" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <figure class="figure figure-like" id="VolEqualsFaceXThick"><div class="image-box" style="width: 80%; margin-left: 10%; margin-right: 10%;"><img src="external/IC/VolFacThik.png" class="contained" alt="Pictures and formulas for the volume of a cylinder and a triangular wedge"></div>
-<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.5<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 21.2.2.5"><a tabindex="-1" href="#VolEqualsFaceXThick" title="Copy heading and permalink for Figure 21.2.2.5" aria-label="Copy heading and permalink for Figure 21.2.2.5">🔗</a></div></figcaption>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.7<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 21.2.2.7"><a tabindex="-1" href="#VolEqualsFaceXThick" title="Copy heading and permalink for Figure 21.2.2.7" aria-label="Copy heading and permalink for Figure 21.2.2.7">🔗</a></div></figcaption>
 </figure>
-<div class="para" id="SUBSUBSECTIONEltVolumes-25">This idea even applies to slabs that have an irregular face.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-25" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="SUBSUBSECTIONEltVolumes-27">This idea even applies to slabs that have an irregular face.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-27" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <figure class="figure figure-like" id="VolEqualsFaceXThick2"><div class="image-box" style="width: 50%; margin-left: 25%; margin-right: 25%;"><img src="external/IC/FaceXThickIrreg.png" class="contained" alt="Picture and formula for the volume of an irregular slab."></div>
-<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.6<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 21.2.2.6"><a tabindex="-1" href="#VolEqualsFaceXThick2" title="Copy heading and permalink for Figure 21.2.2.6" aria-label="Copy heading and permalink for Figure 21.2.2.6">🔗</a></div></figcaption>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.8<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 21.2.2.8"><a tabindex="-1" href="#VolEqualsFaceXThick2" title="Copy heading and permalink for Figure 21.2.2.8" aria-label="Copy heading and permalink for Figure 21.2.2.8">🔗</a></div></figcaption>
 </figure>
-<div class="para" id="SUBSUBSECTIONEltVolumes-27">Let’s illustrate this by addressing the volume of cone.  Recall that we believe that the volume of a cone is 1/3 the volume of the corresponding cylinder, that is, it is <span class="process-math">\(\frac{1}{3}H{\pi R}^2\text{.}\)</span> With this in mind, we will put in a vertical axis, label it <span class="process-math">\(y\text{,}\)</span> and divide the cone into infinitely thin slices. As before, we will only draw one generic slice, but you must imagine that this cone is comprised of infinitely many such slices stacked.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-27" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="SUBSUBSECTIONEltVolumes-29">Let’s illustrate this by addressing the volume of cone.  Recall that we believe that the volume of a cone is 1/3 the volume of the corresponding cylinder, that is, it is <span class="process-math">\(\frac{1}{3}H{\pi R}^2\text{.}\)</span> With this in mind, we will put in a vertical axis, label it <span class="process-math">\(y\text{,}\)</span> and divide the cone into infinitely thin slices. As before, we will only draw one generic slice, but you must imagine that this cone is comprised of infinitely many such slices stacked.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-29" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <figure class="figure figure-like" id="VolCone"><div class="image-box" style="width: 60%; margin-left: 20%; margin-right: 20%;"><img src="external/IC/VolCone.png" class="contained" alt="Cone with generic horizontal rectangle."></div>
-<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.7<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 21.2.2.7"><a tabindex="-1" href="#VolCone" title="Copy heading and permalink for Figure 21.2.2.7" aria-label="Copy heading and permalink for Figure 21.2.2.7">🔗</a></div></figcaption>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.9<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 21.2.2.9"><a tabindex="-1" href="#VolCone" title="Copy heading and permalink for Figure 21.2.2.9" aria-label="Copy heading and permalink for Figure 21.2.2.9">🔗</a></div></figcaption>
 </figure>
-<div class="para" id="SUBSUBSECTIONEltVolumes-29">Drawing this generic slice separately we can compute its volume.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-29" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="SUBSUBSECTIONEltVolumes-31">Drawing this generic slice separately we can compute its volume.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-31" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <figure class="figure figure-like" id="ConeSlice"><div class="image-box" style="width: 50%; margin-left: 25%; margin-right: 25%;"><img src="external/IC/ConeSlice.png" class="contained" alt="A generic slice from a cone and a formula for its volume."></div>
-<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.8<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 21.2.2.8"><a tabindex="-1" href="#ConeSlice" title="Copy heading and permalink for Figure 21.2.2.8" aria-label="Copy heading and permalink for Figure 21.2.2.8">🔗</a></div></figcaption>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.10<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 21.2.2.10"><a tabindex="-1" href="#ConeSlice" title="Copy heading and permalink for Figure 21.2.2.10" aria-label="Copy heading and permalink for Figure 21.2.2.10">🔗</a></div></figcaption>
 </figure>
-<div class="para logical" id="SUBSUBSECTIONEltVolumes-31">
+<div class="para logical" id="SUBSUBSECTIONEltVolumes-33">
 <div class="para">Integrating these volumes, we get</div>
-<div class="displaymath process-math" id="SUBSUBSECTIONEltVolumes-31-1">
+<div class="displaymath process-math" id="SUBSUBSECTIONEltVolumes-33-1">
 \begin{equation*}
 \text{ Volume of cone} = \int_{y=0}^R{\pi r^2\dx{y}} \text{.}
 \end{equation*}
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-31" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-33" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="SUBSUBSECTIONEltVolumes-32">What is left now is to put <span class="process-math">\(r\)</span> in terms of <span class="process-math">\(y\)</span> so the integral can be computed. This can be done by noticing that we have similar triangles.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-32" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="SUBSUBSECTIONEltVolumes-34">What is left now is to put <span class="process-math">\(r\)</span> in terms of <span class="process-math">\(y\)</span> so the integral can be computed. This can be done by noticing that we have similar triangles.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-34" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <figure class="figure figure-like" id="ConeSimTri"><div class="image-box" style="width: 70%; margin-left: 15%; margin-right: 15%;"><img src="external/IC/ConeSimTri.png" class="contained" alt="A right triangle with a similar right triangle inside."></div>
-<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.9<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 21.2.2.9"><a tabindex="-1" href="#ConeSimTri" title="Copy heading and permalink for Figure 21.2.2.9" aria-label="Copy heading and permalink for Figure 21.2.2.9">🔗</a></div></figcaption>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.11<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 21.2.2.11"><a tabindex="-1" href="#ConeSimTri" title="Copy heading and permalink for Figure 21.2.2.11" aria-label="Copy heading and permalink for Figure 21.2.2.11">🔗</a></div></figcaption>
 </figure>
-<div class="para" id="SUBSUBSECTIONEltVolumes-34">This gives us the proportion <span class="process-math">\(\frac{r}{y}=\frac{R}{H}\text{,}\)</span> so <span class="process-math">\(r=\frac{R}{H}y\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-34" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="SUBSUBSECTIONEltVolumes-36">This gives us the proportion <span class="process-math">\(\frac{r}{y}=\frac{R}{H}\text{,}\)</span> so <span class="process-math">\(r=\frac{R}{H}y\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-36" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <article class="exercise exercise-like" id="ConeVol"><h4 class="heading">
-<span class="type">Problem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.10</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Volume of a Cone.</span>
+<span class="type">Problem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.12</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Volume of a Cone.</span>
 </h4>
 <div class="para" id="ConeVol-2-1">Substitute this value for <span class="process-math">\(r\)</span> into the integral and show that the volume of the cone is, in fact,<span class="process-math">\(1/3\)</span> the volume of the cylinder.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ConeVol-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Problem 21.2.2.10: Volume of a Cone"><a tabindex="-1" href="#ConeVol" title="Copy heading and permalink for Problem 21.2.2.10: Volume of a Cone" aria-label="Copy heading and permalink for Problem 21.2.2.10: Volume of a Cone">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Problem 21.2.2.12: Volume of a Cone"><a tabindex="-1" href="#ConeVol" title="Copy heading and permalink for Problem 21.2.2.12: Volume of a Cone" aria-label="Copy heading and permalink for Problem 21.2.2.12: Volume of a Cone">🔗</a></div>
 </article>
 <article class="exercise exercise-like" id="VolSqPyr"><h4 class="heading">
-<span class="type">Problem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.11</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Volume of a Square Based Pyramid.</span>
+<span class="type">Problem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.13</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Volume of a Square Based Pyramid.</span>
 </h4>
 <div class="para" id="VolSqPyr-2-1"> Use the same idea as above to show that the volume of a square based pyramid is <span class="process-math">\(1/3\)</span> the volume of the box with the same base and height<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#VolSqPyr-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div> 
 <figure class="figure figure-like" id="PyramidVolume"><div class="image-box" style="width: 50%; margin-left: 25%; margin-right: 25%;"><img src="external/IC/PyrVol.png" class="contained" alt="A square based pyramid."></div>
-<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.12<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 21.2.2.12"><a tabindex="-1" href="#PyramidVolume" title="Copy heading and permalink for Figure 21.2.2.12" aria-label="Copy heading and permalink for Figure 21.2.2.12">🔗</a></div></figcaption>
-</figure><div class="autopermalink" aria-hidden="true" data-description="Problem 21.2.2.11: Volume of a Square Based Pyramid"><a tabindex="-1" href="#VolSqPyr" title="Copy heading and permalink for Problem 21.2.2.11: Volume of a Square Based Pyramid" aria-label="Copy heading and permalink for Problem 21.2.2.11: Volume of a Square Based Pyramid">🔗</a></div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.14<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 21.2.2.14"><a tabindex="-1" href="#PyramidVolume" title="Copy heading and permalink for Figure 21.2.2.14" aria-label="Copy heading and permalink for Figure 21.2.2.14">🔗</a></div></figcaption>
+</figure><div class="autopermalink" aria-hidden="true" data-description="Problem 21.2.2.13: Volume of a Square Based Pyramid"><a tabindex="-1" href="#VolSqPyr" title="Copy heading and permalink for Problem 21.2.2.13: Volume of a Square Based Pyramid" aria-label="Copy heading and permalink for Problem 21.2.2.13: Volume of a Square Based Pyramid">🔗</a></div>
 </article>
 <article class="exercise exercise-like" id="GeneralCone"><h4 class="heading">
-<span class="type">Problem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.13</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">The Generalized Cone.</span>
+<span class="type">Problem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.15</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">The Generalized Cone.</span>
 </h4>
 <div class="para" id="GeneralCone-2-1">Consider the following “generalized cone.”<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#GeneralCone-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div> 
 <figure class="figure figure-like" id="GenCone"><div class="image-box" style="width: 70%; margin-left: 15%; margin-right: 15%;"><img src="external/IC/GenCone.png" class="contained" alt="A cone an irregular base."></div>
-<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.14<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 21.2.2.14"><a tabindex="-1" href="#GenCone" title="Copy heading and permalink for Figure 21.2.2.14" aria-label="Copy heading and permalink for Figure 21.2.2.14">🔗</a></div></figcaption>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.16<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 21.2.2.16"><a tabindex="-1" href="#GenCone" title="Copy heading and permalink for Figure 21.2.2.16" aria-label="Copy heading and permalink for Figure 21.2.2.16">🔗</a></div></figcaption>
 </figure> 
 <div class="para" id="GeneralCone-2-3">Show that the volume of this cone is <span class="process-math">\(1/3\)</span> the volume of the “generalized cylinder” with the same height and same base. That is, show that the volume of this cone is <span class="process-math">\(3 \text{ (Area of base)}\times \text{ height }\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#GeneralCone-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
@@ -1500,141 +1577,141 @@ b,\ \)</span>and <span class="process-math">\(h\)</span> and use this to obtain 
 <div class="hint solution-like knowl__content">
 <div class="para" id="GeneralCone-3-1">The generic slice is similar to the base. When you set up a proportion between the areas, it is proportional to the squares of the distances from the apex.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#GeneralCone-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Hint 21.2.2.13.1"><a tabindex="-1" href="#GeneralCone-3" title="Copy heading and permalink for Hint 21.2.2.13.1" aria-label="Copy heading and permalink for Hint 21.2.2.13.1">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Hint 21.2.2.15.1"><a tabindex="-1" href="#GeneralCone-3" title="Copy heading and permalink for Hint 21.2.2.15.1" aria-label="Copy heading and permalink for Hint 21.2.2.15.1">🔗</a></div>
 </div></details>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Problem 21.2.2.13: The Generalized Cone"><a tabindex="-1" href="#GeneralCone" title="Copy heading and permalink for Problem 21.2.2.13: The Generalized Cone" aria-label="Copy heading and permalink for Problem 21.2.2.13: The Generalized Cone">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Problem 21.2.2.15: The Generalized Cone"><a tabindex="-1" href="#GeneralCone" title="Copy heading and permalink for Problem 21.2.2.15: The Generalized Cone" aria-label="Copy heading and permalink for Problem 21.2.2.15: The Generalized Cone">🔗</a></div>
 </article>
-<div class="para" id="SUBSUBSECTIONEltVolumes-38">Having determined the volume of various cones, let’s return to the problem of their frusta.  We saw that the volume of the frustum of a square based pyramid with height <span class="process-math">\(h\)</span> and base sides <span class="process-math">\(a\)</span> and <span class="process-math">\(b\)</span> is <span class="process-math">\(\frac{1}{3}h\left(a^2+ab+b^2\right)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-38" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="SUBSUBSECTIONEltVolumes-40">Having determined the volume of various cones, let’s return to the problem of their frusta.  We saw that the volume of the frustum of a square based pyramid with height <span class="process-math">\(h\)</span> and base sides <span class="process-math">\(a\)</span> and <span class="process-math">\(b\)</span> is <span class="process-math">\(\frac{1}{3}h\left(a^2+ab+b^2\right)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-40" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<article class="exercise exercise-like" id="SUBSUBSECTIONEltVolumes-39"><h4 class="heading">
-<span class="type">Problem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.15</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+<article class="exercise exercise-like" id="SUBSUBSECTIONEltVolumes-41"><h4 class="heading">
+<span class="type">Problem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.17</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
 </h4>
-<div class="para" id="SUBSUBSECTIONEltVolumes-39-1">Consider the following frustum of a circular cone.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-39-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="SUBSUBSECTIONEltVolumes-41-1">Consider the following frustum of a circular cone.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-41-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="image-box" style="width: 65%; margin-left: 17.5%; margin-right: 17.5%;"><img src="external/IC/TruncPyr3.png" class="contained"></div>
-<div class="para logical" id="SUBSUBSECTIONEltVolumes-39-3">
+<div class="para logical" id="SUBSUBSECTIONEltVolumes-41-3">
 <div class="para">Use an argument similar to that of the truncated pyramid to show that the volume of the frustum of the cone is given by</div>
-<div class="displaymath process-math" id="SUBSUBSECTIONEltVolumes-39-3-1">
+<div class="displaymath process-math" id="SUBSUBSECTIONEltVolumes-41-3-1">
 \begin{equation*}
 \frac{1}{3}\pi h\left(a^2+ab+b^2\right)
 \end{equation*}
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-39-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-41-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Problem 21.2.2.15"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-39" title="Copy heading and permalink for Problem 21.2.2.15" aria-label="Copy heading and permalink for Problem 21.2.2.15">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Problem 21.2.2.17"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-41" title="Copy heading and permalink for Problem 21.2.2.17" aria-label="Copy heading and permalink for Problem 21.2.2.17">🔗</a></div>
 </article>
-<div class="para logical" id="SUBSUBSECTIONEltVolumes-40">
+<div class="para logical" id="SUBSUBSECTIONEltVolumes-42">
 <div class="para">To see how we can obtain the volume of the frustum of a generalized cone, notice that we can write the formulas we’ve already obtained as</div>
-<div class="displaymath process-math" id="SUBSUBSECTIONEltVolumes-40-1">
+<div class="displaymath process-math" id="SUBSUBSECTIONEltVolumes-42-1">
 \begin{equation*}
 \frac{1}{3}h\left(a^2+ab+b^2\right)=\frac{1}{3}h\left(a^2+\sqrt{a^2b^2}+b^2\right)
 \end{equation*}
 </div>
-<div class="displaymath process-math" id="SUBSUBSECTIONEltVolumes-40-2">
+<div class="displaymath process-math" id="SUBSUBSECTIONEltVolumes-42-2">
 \begin{equation*}
 \frac{1}{3}\pi h\left(a^2+ab+b^2\right)=\frac{1}{3}h(\pi
 a^2+\sqrt{\left(\pi a^2\right)\left(\pi b^2\right)}+\pi b^2)\text{.}
 \end{equation*}
 </div>
 <div class="para">This seems to suggest that the volume of the frustum of a generalized cone is given by</div>
-<div class="displaymath process-math" id="SUBSUBSECTIONEltVolumes-40-3">
+<div class="displaymath process-math" id="SUBSUBSECTIONEltVolumes-42-3">
 \begin{equation*}
 \frac{1}{3}h\left(A+\sqrt{AB}+B\right)
 \end{equation*}
 </div>
 <div class="para">where <span class="process-math">\(h\)</span> is the height and <span class="process-math">\(A\)</span> and <span class="process-math">\(B\)</span> are the areas of the two bases.</div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-40" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-42" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<article class="exercise exercise-like" id="SUBSUBSECTIONEltVolumes-41"><h4 class="heading">
-<span class="type">Problem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.16</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+<article class="exercise exercise-like" id="SUBSUBSECTIONEltVolumes-43"><h4 class="heading">
+<span class="type">Problem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.18</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
 </h4>
-<div class="para" id="SUBSUBSECTIONEltVolumes-41-1-1">Verify that this formula for the volume of the frustum of a generalized cone is correct.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-41-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="SUBSUBSECTIONEltVolumes-43-1-1">Verify that this formula for the volume of the frustum of a generalized cone is correct.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-43-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="solutions">
-<details id="SUBSUBSECTIONEltVolumes-41-2" class="hint solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Hint</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<details id="SUBSUBSECTIONEltVolumes-43-2" class="hint solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Hint</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
 <div class="hint solution-like knowl__content">
-<div class="para" id="SUBSUBSECTIONEltVolumes-41-2-1">Consider the following diagram of the cone and the frustum cut from it.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-41-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="SUBSUBSECTIONEltVolumes-43-2-1">Consider the following diagram of the cone and the frustum cut from it.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-43-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="image-box" style="width: 65%; margin-left: 17.5%; margin-right: 17.5%;"><img src="external/IC/TruncCone1.png" class="contained"></div>
-<div class="autopermalink" aria-hidden="true" data-description="Hint 21.2.2.16.1"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-41-2" title="Copy heading and permalink for Hint 21.2.2.16.1" aria-label="Copy heading and permalink for Hint 21.2.2.16.1">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Hint 21.2.2.18.1"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-43-2" title="Copy heading and permalink for Hint 21.2.2.18.1" aria-label="Copy heading and permalink for Hint 21.2.2.18.1">🔗</a></div>
 </div></details>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Problem 21.2.2.16"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-41" title="Copy heading and permalink for Problem 21.2.2.16" aria-label="Copy heading and permalink for Problem 21.2.2.16">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Problem 21.2.2.18"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-43" title="Copy heading and permalink for Problem 21.2.2.18" aria-label="Copy heading and permalink for Problem 21.2.2.18">🔗</a></div>
 </article>
-<div class="para" id="SUBSUBSECTIONEltVolumes-42">When we use an argument similar to that of the truncated pyramid, notice that <span class="process-math">\(\frac{x+h}{x}=\sqrt{\frac{B}{A}}\)</span> .]<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-42" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="SUBSUBSECTIONEltVolumes-44">When we use an argument similar to that of the truncated pyramid, notice that <span class="process-math">\(\frac{x+h}{x}=\sqrt{\frac{B}{A}}\)</span> .]<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-44" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="SUBSUBSECTIONEltVolumes-43">###############################################################<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-43" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="SUBSUBSECTIONEltVolumes-45">###############################################################<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-45" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="SUBSUBSECTIONEltVolumes-44">As we stated before and as you have seen, we have been focusing on areas to help us understand properties of definite integrals. However, this idea of adding infinitesimal quantities can be applied in a number of other applications. Keep in mind our general strategy of applying a relatively simple formula on an infinitely small piece and then integrating (adding) these infinitely small quantities. Take, for example, the volume of the following box.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-44" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="SUBSUBSECTIONEltVolumes-46">As we stated before and as you have seen, we have been focusing on areas to help us understand properties of definite integrals. However, this idea of adding infinitesimal quantities can be applied in a number of other applications. Keep in mind our general strategy of applying a relatively simple formula on an infinitely small piece and then integrating (adding) these infinitely small quantities. Take, for example, the volume of the following box.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-46" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="SUBSUBSECTIONEltVolumes-45">Combining this formula with our idea of dividing and integrating provides a way to compute the volumes of more general solids.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-45" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="SUBSUBSECTIONEltVolumes-47">Combining this formula with our idea of dividing and integrating provides a way to compute the volumes of more general solids.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-47" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para" id="SUBSUBSECTIONEltVolumes-46">Let’s verify this. We know that the volume of the cylinder is given by <span class="process-math">\(\pi R^2\text{.}\)</span> We need to show that the volume of the cone is <span class="process-math">\(1/3\)</span> of that.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-46" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="SUBSUBSECTIONEltVolumes-48">Let’s verify this. We know that the volume of the cylinder is given by <span class="process-math">\(\pi R^2\text{.}\)</span> We need to show that the volume of the cone is <span class="process-math">\(1/3\)</span> of that.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-48" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <article class="exercise exercise-like" id="FrustomVol"><h4 class="heading">
-<span class="type">Problem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.17</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Volume of a Frustum.</span>
+<span class="type">Problem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.19</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Volume of a Frustum.</span>
 </h4>
 <div class="introduction" id="FrustomVol-2">
 <div class="para" id="FrustomVol-2-1">A frustum of a cone is basically a cone with the top chopped off.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#FrustomVol-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <figure class="figure figure-like" id="FrustumVol"><div class="image-box" style="width: 80%; margin-left: 10%; margin-right: 10%;"><img src="external/IC/FrustumVol.png" class="contained" alt="A frustum"></div>
-<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.18<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 21.2.2.18"><a tabindex="-1" href="#FrustumVol" title="Copy heading and permalink for Figure 21.2.2.18" aria-label="Copy heading and permalink for Figure 21.2.2.18">🔗</a></div></figcaption>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.20<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 21.2.2.20"><a tabindex="-1" href="#FrustumVol" title="Copy heading and permalink for Figure 21.2.2.20" aria-label="Copy heading and permalink for Figure 21.2.2.20">🔗</a></div></figcaption>
 </figure>
 </div>
 <article class="task exercise-like" id="FrustomVol-3"><h5 class="heading"><span class="codenumber">(a)</span></h5>
 <div class="para" id="FrustomVol-3-1-1">Use a definite integral to compute the volume of this frustum. Remember to do the entire set up as above – we insist!<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#FrustomVol-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Task 21.2.2.17.a"><a tabindex="-1" href="#FrustomVol-3" title="Copy heading and permalink for Task 21.2.2.17.a" aria-label="Copy heading and permalink for Task 21.2.2.17.a">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 21.2.2.19.a"><a tabindex="-1" href="#FrustomVol-3" title="Copy heading and permalink for Task 21.2.2.19.a" aria-label="Copy heading and permalink for Task 21.2.2.19.a">🔗</a></div>
 </article>
 <article class="task exercise-like" id="FrustomVol-4"><h5 class="heading"><span class="codenumber">(b)</span></h5>
 <div class="para" id="FrustomVol-4-1-1">Verify your answer in part a by computing the volume of the frustum without calculus. This will involve finding the volume of the cone from which the frustum was cut and subtracting the volume of the top that was cut off. To do this, you will need to find the height of that cone.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#FrustomVol-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Task 21.2.2.17.b"><a tabindex="-1" href="#FrustomVol-4" title="Copy heading and permalink for Task 21.2.2.17.b" aria-label="Copy heading and permalink for Task 21.2.2.17.b">🔗</a></div>
-</article><div class="autopermalink" aria-hidden="true" data-description="Problem 21.2.2.17: Volume of a Frustum"><a tabindex="-1" href="#FrustomVol" title="Copy heading and permalink for Problem 21.2.2.17: Volume of a Frustum" aria-label="Copy heading and permalink for Problem 21.2.2.17: Volume of a Frustum">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 21.2.2.19.b"><a tabindex="-1" href="#FrustomVol-4" title="Copy heading and permalink for Task 21.2.2.19.b" aria-label="Copy heading and permalink for Task 21.2.2.19.b">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Problem 21.2.2.19: Volume of a Frustum"><a tabindex="-1" href="#FrustomVol" title="Copy heading and permalink for Problem 21.2.2.19: Volume of a Frustum" aria-label="Copy heading and permalink for Problem 21.2.2.19: Volume of a Frustum">🔗</a></div>
 </article>
 <figure class="figure figure-like" id="SphereByRevAboutX"><div class="image-box" style="width: 70%; margin-left: 15%; margin-right: 15%;"><img src="external/IC/SpherRevX.png" class="contained" alt="A sphere generated by revolving about the x axis."></div>
-<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.19<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 21.2.2.19"><a tabindex="-1" href="#SphereByRevAboutX" title="Copy heading and permalink for Figure 21.2.2.19" aria-label="Copy heading and permalink for Figure 21.2.2.19">🔗</a></div></figcaption>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.21<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 21.2.2.21"><a tabindex="-1" href="#SphereByRevAboutX" title="Copy heading and permalink for Figure 21.2.2.21" aria-label="Copy heading and permalink for Figure 21.2.2.21">🔗</a></div></figcaption>
 </figure>
-<div class="para" id="SUBSUBSECTIONEltVolumes-49">We will draw and label a generic rectangle of width <span class="process-math">\(\dx{s}\)</span> and height <span class="process-math">\(y\)</span> and compute the volume of the disk generated by revolving this rectangle about the <span class="process-math">\(x\)</span>-axis. As before, we will draw and label the disk on the .<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-49" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="SUBSUBSECTIONEltVolumes-51">We will draw and label a generic rectangle of width <span class="process-math">\(\dx{s}\)</span> and height <span class="process-math">\(y\)</span> and compute the volume of the disk generated by revolving this rectangle about the <span class="process-math">\(x\)</span>-axis. As before, we will draw and label the disk on the .<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-51" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <figure class="figure figure-like" id="VolSphereWithDiffDisc"><div class="image-box" style="width: 70%; margin-left: 15%; margin-right: 15%;"><img src="external/IC/VolSphereWithDiffDisc.png" class="contained" alt="The same sphere with a generic disk and area and volume formulas."></div>
-<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.20<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 21.2.2.20"><a tabindex="-1" href="#VolSphereWithDiffDisc" title="Copy heading and permalink for Figure 21.2.2.20" aria-label="Copy heading and permalink for Figure 21.2.2.20">🔗</a></div></figcaption>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.22<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 21.2.2.22"><a tabindex="-1" href="#VolSphereWithDiffDisc" title="Copy heading and permalink for Figure 21.2.2.22" aria-label="Copy heading and permalink for Figure 21.2.2.22">🔗</a></div></figcaption>
 </figure>
-<div class="para" id="SUBSUBSECTIONEltVolumes-51">Again, we insist that you go through this process (including drawing all of the pictures) instead of trying to memorize some formula. Admit it, with the disk drawn and labeled, wasn’t determining the volume of disk relatively easy. The integral only came in when we wanted to “integrate” all of the volumes of the disks together.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-51" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="SUBSUBSECTIONEltVolumes-53">Again, we insist that you go through this process (including drawing all of the pictures) instead of trying to memorize some formula. Admit it, with the disk drawn and labeled, wasn’t determining the volume of disk relatively easy. The integral only came in when we wanted to “integrate” all of the volumes of the disks together.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-53" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <article class="exercise exercise-like" id="SphereVolXRev"><h4 class="heading">
-<span class="type">Problem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.21</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Volume of a Sphere (rotation about the horizontal axis)..</span>
+<span class="type">Problem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.23</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Volume of a Sphere (rotation about the horizontal axis)..</span>
 </h4>
 <div class="para" id="SphereVolXRev-2-1"> Compute the integral above to determine that the volume of the sphere is, in fact, <span class="process-math">\(\frac43 \pi r^3\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SphereVolXRev-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Problem 21.2.2.21: Volume of a Sphere (rotation about the horizontal axis)."><a tabindex="-1" href="#SphereVolXRev" title="Copy heading and permalink for Problem 21.2.2.21: Volume of a Sphere (rotation about the horizontal axis)." aria-label="Copy heading and permalink for Problem 21.2.2.21: Volume of a Sphere (rotation about the horizontal axis).">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Problem 21.2.2.23: Volume of a Sphere (rotation about the horizontal axis)."><a tabindex="-1" href="#SphereVolXRev" title="Copy heading and permalink for Problem 21.2.2.23: Volume of a Sphere (rotation about the horizontal axis)." aria-label="Copy heading and permalink for Problem 21.2.2.23: Volume of a Sphere (rotation about the horizontal axis).">🔗</a></div>
 </article>
 <article class="exercise exercise-like" id="CyclRevX"><h4 class="heading">
-<span class="type">Problem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.22</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Revolving a Cycloid.</span>
+<span class="type">Problem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.24</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Revolving a Cycloid.</span>
 </h4>
 <div class="para" id="CyclRevX-2-1"> Find the volume of the solid generated by revolving one arch of the following cycloid about the <span class="process-math">\(x\)</span> axis.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#CyclRevX-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div> 
 <figure class="figure figure-like" id="fig-CycloidVolume"><div class="image-box" style="width: 80%; margin-left: 10%; margin-right: 10%;"><img src="external/IC/CycloidArea.png" class="contained" alt="Cycloid generated by rolling a circle."></div>
-<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.23<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 21.2.2.23"><a tabindex="-1" href="#fig-CycloidVolume" title="Copy heading and permalink for Figure 21.2.2.23" aria-label="Copy heading and permalink for Figure 21.2.2.23">🔗</a></div></figcaption>
-</figure><div class="autopermalink" aria-hidden="true" data-description="Problem 21.2.2.22: Revolving a Cycloid"><a tabindex="-1" href="#CyclRevX" title="Copy heading and permalink for Problem 21.2.2.22: Revolving a Cycloid" aria-label="Copy heading and permalink for Problem 21.2.2.22: Revolving a Cycloid">🔗</a></div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.25<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 21.2.2.25"><a tabindex="-1" href="#fig-CycloidVolume" title="Copy heading and permalink for Figure 21.2.2.25" aria-label="Copy heading and permalink for Figure 21.2.2.25">🔗</a></div></figcaption>
+</figure><div class="autopermalink" aria-hidden="true" data-description="Problem 21.2.2.24: Revolving a Cycloid"><a tabindex="-1" href="#CyclRevX" title="Copy heading and permalink for Problem 21.2.2.24: Revolving a Cycloid" aria-label="Copy heading and permalink for Problem 21.2.2.24: Revolving a Cycloid">🔗</a></div>
 </article>
-<div class="para" id="SUBSUBSECTIONEltVolumes-54">Of course, this technique can be applied to find the volume of a more general “solid of revolution.”<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-54" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="SUBSUBSECTIONEltVolumes-56">Of course, this technique can be applied to find the volume of a more general “solid of revolution.”<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-56" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <article class="exercise exercise-like" id="exer-GenSolidRevX"><h4 class="heading">
-<span class="type">Problem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.24</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+<span class="type">Problem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.26</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
 </h4>
 <div class="introduction" id="exer-GenSolidRevX-1">
 <div class="para" id="exer-GenSolidRevX-1-1"> Consider the following region bounded by the curves <span class="process-math">\(y=y_1(x)\)</span> and <span class="process-math">\(y=y_2(x)\)</span> and a generic rectangle of width <span class="process-math">\(\dx{x}\)</span> inside it.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exer-GenSolidRevX-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <figure class="figure figure-like" id="fig-GenVolRevX"><div class="image-box" style="width: 70%; margin-left: 15%; margin-right: 15%;"><img src="external/IC/GenVolRevX.png" class="contained"></div>
-<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.25<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 21.2.2.25"><a tabindex="-1" href="#fig-GenVolRevX" title="Copy heading and permalink for Figure 21.2.2.25" aria-label="Copy heading and permalink for Figure 21.2.2.25">🔗</a></div></figcaption>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.27<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 21.2.2.27"><a tabindex="-1" href="#fig-GenVolRevX" title="Copy heading and permalink for Figure 21.2.2.27" aria-label="Copy heading and permalink for Figure 21.2.2.27">🔗</a></div></figcaption>
 </figure>
 </div>
 <article class="task exercise-like" id="exer-GenSolidRevX-2"><h5 class="heading"><span class="codenumber">(a)</span></h5>
 <div class="para" id="exer-GenSolidRevX-2-1-1">Draw and label the thickness and inside and outside radii of the “washer” created by revolving this generic rectangle about the <span class="process-math">\(x\)</span>-axis.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exer-GenSolidRevX-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Task 21.2.2.24.a"><a tabindex="-1" href="#exer-GenSolidRevX-2" title="Copy heading and permalink for Task 21.2.2.24.a" aria-label="Copy heading and permalink for Task 21.2.2.24.a">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 21.2.2.26.a"><a tabindex="-1" href="#exer-GenSolidRevX-2" title="Copy heading and permalink for Task 21.2.2.26.a" aria-label="Copy heading and permalink for Task 21.2.2.26.a">🔗</a></div>
 </article>
 <article class="task exercise-like" id="exer-GenSolidRevX-3"><h5 class="heading"><span class="codenumber">(b)</span></h5>
 <div class="para logical" id="exer-GenSolidRevX-3-1-1">
@@ -1646,28 +1723,28 @@ a^2+\sqrt{\left(\pi a^2\right)\left(\pi b^2\right)}+\pi b^2)\text{.}
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exer-GenSolidRevX-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Task 21.2.2.24.b"><a tabindex="-1" href="#exer-GenSolidRevX-3" title="Copy heading and permalink for Task 21.2.2.24.b" aria-label="Copy heading and permalink for Task 21.2.2.24.b">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 21.2.2.26.b"><a tabindex="-1" href="#exer-GenSolidRevX-3" title="Copy heading and permalink for Task 21.2.2.26.b" aria-label="Copy heading and permalink for Task 21.2.2.26.b">🔗</a></div>
 </article>
 <article class="task exercise-like" id="exer-GenSolidRevX-4"><h5 class="heading"><span class="codenumber">(c)</span></h5>
 <div class="para" id="exer-GenSolidRevX-4-1-1">To emphasize that you should use the process and not memorize a formula, find the integral that will compute the volume of the solid generated by revolving this region about a horizontal line <span class="process-math">\(y=c\)</span> not passing through the region. You can assume for the sake of argument that the line lies below the region.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exer-GenSolidRevX-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Task 21.2.2.24.c"><a tabindex="-1" href="#exer-GenSolidRevX-4" title="Copy heading and permalink for Task 21.2.2.24.c" aria-label="Copy heading and permalink for Task 21.2.2.24.c">🔗</a></div>
-</article><div class="autopermalink" aria-hidden="true" data-description="Problem 21.2.2.24"><a tabindex="-1" href="#exer-GenSolidRevX" title="Copy heading and permalink for Problem 21.2.2.24" aria-label="Copy heading and permalink for Problem 21.2.2.24">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 21.2.2.26.c"><a tabindex="-1" href="#exer-GenSolidRevX-4" title="Copy heading and permalink for Task 21.2.2.26.c" aria-label="Copy heading and permalink for Task 21.2.2.26.c">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Problem 21.2.2.26"><a tabindex="-1" href="#exer-GenSolidRevX" title="Copy heading and permalink for Problem 21.2.2.26" aria-label="Copy heading and permalink for Problem 21.2.2.26">🔗</a></div>
 </article>
 <article class="exercise exercise-like" id="GenVolRevY"><h4 class="heading">
-<span class="type">Problem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.26</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+<span class="type">Problem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.28</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
 </h4>
 <div class="introduction" id="GenVolRevY-1">
 <div class="para" id="GenVolRevY-1-1"> Consider the following region bounded by the curves <span class="process-math">\(x=x_1(y)\)</span> and <span class="process-math">\(x=x_2(y)\)</span> and the vertical line <span class="process-math">\(x=c\)</span> to the left of this region.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#GenVolRevY-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <figure class="figure figure-like" id="fig-GenVolRevY"><div class="image-box" style="width: 70%; margin-left: 15%; margin-right: 15%;"><img src="external/IC/GenVolRevY.png" class="contained"></div>
-<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.27<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 21.2.2.27"><a tabindex="-1" href="#fig-GenVolRevY" title="Copy heading and permalink for Figure 21.2.2.27" aria-label="Copy heading and permalink for Figure 21.2.2.27">🔗</a></div></figcaption>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.29<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 21.2.2.29"><a tabindex="-1" href="#fig-GenVolRevY" title="Copy heading and permalink for Figure 21.2.2.29" aria-label="Copy heading and permalink for Figure 21.2.2.29">🔗</a></div></figcaption>
 </figure>
 </div>
 <article class="task exercise-like" id="GenVolRevY-2"><h5 class="heading"><span class="codenumber">(a)</span></h5>
 <div class="para" id="GenVolRevY-2-1-1">Draw and label the washer created by revolving the horizontal rectangle around the line <span class="process-math">\(x=c\)</span> and use this to find a formula for the volume of this washer.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#GenVolRevY-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Task 21.2.2.26.a"><a tabindex="-1" href="#GenVolRevY-2" title="Copy heading and permalink for Task 21.2.2.26.a" aria-label="Copy heading and permalink for Task 21.2.2.26.a">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 21.2.2.28.a"><a tabindex="-1" href="#GenVolRevY-2" title="Copy heading and permalink for Task 21.2.2.28.a" aria-label="Copy heading and permalink for Task 21.2.2.28.a">🔗</a></div>
 </article>
 <article class="task exercise-like" id="GenVolRevY-3"><h5 class="heading"><span class="codenumber">(b)</span></h5>
 <details id="GenVolRevY-3-1-1" class="aside aside-like born-hidden-knowl"><summary class="knowl__link"><h6 class="heading">
@@ -1687,14 +1764,14 @@ a^2+\sqrt{\left(\pi a^2\right)\left(\pi b^2\right)}+\pi b^2)\text{.}
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#GenVolRevY-3-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Task 21.2.2.26.b"><a tabindex="-1" href="#GenVolRevY-3" title="Copy heading and permalink for Task 21.2.2.26.b" aria-label="Copy heading and permalink for Task 21.2.2.26.b">🔗</a></div>
-</article><div class="autopermalink" aria-hidden="true" data-description="Problem 21.2.2.26"><a tabindex="-1" href="#GenVolRevY" title="Copy heading and permalink for Problem 21.2.2.26" aria-label="Copy heading and permalink for Problem 21.2.2.26">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 21.2.2.28.b"><a tabindex="-1" href="#GenVolRevY-3" title="Copy heading and permalink for Task 21.2.2.28.b" aria-label="Copy heading and permalink for Task 21.2.2.28.b">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Problem 21.2.2.28"><a tabindex="-1" href="#GenVolRevY" title="Copy heading and permalink for Problem 21.2.2.28" aria-label="Copy heading and permalink for Problem 21.2.2.28">🔗</a></div>
 </article>
-<details id="SUBSUBSECTIONEltVolumes-57" class="aside aside-like born-hidden-knowl"><summary class="knowl__link"><h4 class="heading">
+<details id="SUBSUBSECTIONEltVolumes-59" class="aside aside-like born-hidden-knowl"><summary class="knowl__link"><h4 class="heading">
 <span class="type">Aside<span class="colon heading-divison-mark heading-divison-mark__colon">:</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">To do.</span>
 </h4></summary>
 <aside class="aside aside-like knowl__content">
-<div class="para" id="SUBSUBSECTIONEltVolumes-57-2">We need to add a bunch of volume of revolution problems here.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-57-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="SUBSUBSECTIONEltVolumes-59-2">We need to add a bunch of volume of revolution problems here.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes-59-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 </aside></details><div class="autopermalink" aria-hidden="true" data-description="Subsubsection: Elementary Volumes"><a tabindex="-1" href="#SUBSUBSECTIONEltVolumes" title="Copy heading and permalink for Subsubsection: Elementary Volumes" aria-label="Copy heading and permalink for Subsubsection: Elementary Volumes">🔗</a></div>
 </section>
@@ -1705,12 +1782,12 @@ a^2+\sqrt{\left(\pi a^2\right)\left(\pi b^2\right)}+\pi b^2)\text{.}
 <div class="para" id="sec-VolByShells-2">As you no doubt noticed, when we had to compute the volume of a solid generated by revolving a region about the <span class="process-math">\(x\)</span>-axis (or any horizontal line), we obtained an integral with <span class="process-math">\(\dx{x}\)</span> in it, which meant that we would put everything in terms of <span class="process-math">\(x\text{.}\)</span> Likewise, when we revolved about the <span class="process-math">\(y\)</span>-axis, we had to put everything in terms of <span class="process-math">\(y\text{.}\)</span> Sometimes this is not practical or leads to an undesirable integral. Consider the following example of the region bounded by <span class="process-math">\(y=0\)</span> and <span class="process-math">\(y=3(x-x^3)\)</span> revolved about the <span class="process-math">\(y\)</span>-axis. Going through our set up (Yes, we must do it too!), we have the following generic rectangle revolved around to create a washer.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-VolByShells-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <figure class="figure figure-like" id="fig-VolByWasher"><div class="image-box" style="width: 70%; margin-left: 15%; margin-right: 15%;"><img src="external/IC/VolByWasher.png" class="contained"></div>
-<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.28<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 21.2.2.28"><a tabindex="-1" href="#fig-VolByWasher" title="Copy heading and permalink for Figure 21.2.2.28" aria-label="Copy heading and permalink for Figure 21.2.2.28">🔗</a></div></figcaption>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.30<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 21.2.2.30"><a tabindex="-1" href="#fig-VolByWasher" title="Copy heading and permalink for Figure 21.2.2.30" aria-label="Copy heading and permalink for Figure 21.2.2.30">🔗</a></div></figcaption>
 </figure>
 <div class="para" id="sec-VolByShells-4">This set up (with the picture) was really the easy part. The harder part is putting everything in terms of <span class="process-math">\(y\)</span> and integrating. For instance, we would need to solve <span class="process-math">\(y=3(x-x^3)\)</span> for <span class="process-math">\(x\)</span> in terms of <span class="process-math">\(y\text{.}\)</span> Furthermore, we would need to figure out the maximum value of <span class="process-math">\(y=3\left(x-x^3\right) \)</span> on the interval <span class="process-math">\([0,1]\text{.}\)</span>  All of this is doable, but inconvenient. What would be preferable would be to leave everything in terms of <span class="process-math">\(x\text{,}\)</span> but this would entail drawing a vertical box instead.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-VolByShells-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <figure class="figure figure-like" id="IntShellExamp"><div class="image-box" style="width: 80%; margin-left: 10%; margin-right: 10%;"><img src="external/IC/IntShellExamp.png" class="contained"></div>
-<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.29<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 21.2.2.29"><a tabindex="-1" href="#IntShellExamp" title="Copy heading and permalink for Figure 21.2.2.29" aria-label="Copy heading and permalink for Figure 21.2.2.29">🔗</a></div></figcaption>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.31<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 21.2.2.31"><a tabindex="-1" href="#IntShellExamp" title="Copy heading and permalink for Figure 21.2.2.31" aria-label="Copy heading and permalink for Figure 21.2.2.31">🔗</a></div></figcaption>
 </figure>
 <div class="para logical" id="sec-VolByShells-6">
 <div class="para">If we were to treat the right–hand object as a very tall washer with inside radius <span class="process-math">\(x\text{,}\)</span> outside radius <span class="process-math">\(x+\dx{x}\text{,}\)</span> and height <span class="process-math">\(y\text{,}\)</span> we would get its volume to be</div>
@@ -1742,7 +1819,7 @@ x^2+2x\dx{x}+(\dx{x})^2\right) y=\pi
 <div class="para" id="sec-VolByShells-7">If you feel as funny (or perhaps more) about ignoring the <span class="process-math">\((\dx{x})^2\)</span> as you did with the product rule, there is another way to look at this that might help your queasiness and provide a better way of remembering what to do in this situation. Basically, instead of calling the revolution of the generic rectangle a tall washer, we will call it a (cylindrical) shell. This sounds somewhat silly, but it really points out the difference. For a washer, the height is infinitesimal, whereas for a shell, the thickness of the wall is infinitesimal. For a physical analogy, this is the difference between an actual metal washer and a piece of metal tubing. To figure out the volume of the tubing (shell), we can slice it open and flatten it out into a rectangular piece of metal. This is not so easily done with a washer. This provides a shortcut (and device) for computing the volume of a shell; just compute the volume of the flattened version.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-VolByShells-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <figure class="figure figure-like" id="ShellFlattened"><div class="image-box" style="width: 90%; margin-left: 5%; margin-right: 5%;"><img src="external/IC/ShellFlattened.png" class="contained" alt="A cylindrical shell opened and flattened."></div>
-<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.30<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 21.2.2.30"><a tabindex="-1" href="#ShellFlattened" title="Copy heading and permalink for Figure 21.2.2.30" aria-label="Copy heading and permalink for Figure 21.2.2.30">🔗</a></div></figcaption>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.32<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 21.2.2.32"><a tabindex="-1" href="#ShellFlattened" title="Copy heading and permalink for Figure 21.2.2.32" aria-label="Copy heading and permalink for Figure 21.2.2.32">🔗</a></div></figcaption>
 </figure>
 <div class="para logical" id="sec-VolByShells-9">
 <div class="para">Using the flattened–out version, we have that the volume of the shell is given by</div>
@@ -1774,19 +1851,19 @@ x_2^2-x_1^2\right) \dx{y}\\
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-VolByShells-10" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <article class="exercise exercise-like" id="exer-GenShells"><h4 class="heading">
-<span class="type">Problem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.31</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Generic volume using shells.</span>
+<span class="type">Problem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.33</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Generic volume using shells.</span>
 </h4>
 <div class="introduction" id="exer-GenShells-2">
 <div class="para" id="exer-GenShells-2-1"> Consider the following region bounded by the curves <span class="process-math">\(y=y_1(x)\)</span> and <span class="process-math">\(y=y_2(x)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exer-GenShells-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <figure class="figure figure-like" id="GenShells"><div class="image-box" style="width: 70%; margin-left: 15%; margin-right: 15%;"><img src="external/IC/GenShells.png" class="contained" alt="Generic area bounded by two curves."></div>
-<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.32<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 21.2.2.32"><a tabindex="-1" href="#GenShells" title="Copy heading and permalink for Figure 21.2.2.32" aria-label="Copy heading and permalink for Figure 21.2.2.32">🔗</a></div></figcaption>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.34<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 21.2.2.34"><a tabindex="-1" href="#GenShells" title="Copy heading and permalink for Figure 21.2.2.34" aria-label="Copy heading and permalink for Figure 21.2.2.34">🔗</a></div></figcaption>
 </figure>
 </div>
 <article class="task exercise-like" id="exer-GenShells-3"><h5 class="heading"><span class="codenumber">(a)</span></h5>
 <div class="para" id="exer-GenShells-3-1-1">Draw and label a generic vertical rectangle in this region and draw and label the shell generated by revolving this rectangle about the vertical line <span class="process-math">\(x=c\)</span> to the left of the region.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exer-GenShells-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Task 21.2.2.31.a"><a tabindex="-1" href="#exer-GenShells-3" title="Copy heading and permalink for Task 21.2.2.31.a" aria-label="Copy heading and permalink for Task 21.2.2.31.a">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 21.2.2.33.a"><a tabindex="-1" href="#exer-GenShells-3" title="Copy heading and permalink for Task 21.2.2.33.a" aria-label="Copy heading and permalink for Task 21.2.2.33.a">🔗</a></div>
 </article>
 <article class="task exercise-like" id="exer-GenShells-4"><h5 class="heading"><span class="codenumber">(b)</span></h5>
 <div class="para logical" id="exer-GenShells-4-1-1">
@@ -1798,36 +1875,36 @@ x_2^2-x_1^2\right) \dx{y}\\
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exer-GenShells-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Task 21.2.2.31.b"><a tabindex="-1" href="#exer-GenShells-4" title="Copy heading and permalink for Task 21.2.2.31.b" aria-label="Copy heading and permalink for Task 21.2.2.31.b">🔗</a></div>
-</article><div class="autopermalink" aria-hidden="true" data-description="Problem 21.2.2.31: Generic volume using shells"><a tabindex="-1" href="#exer-GenShells" title="Copy heading and permalink for Problem 21.2.2.31: Generic volume using shells" aria-label="Copy heading and permalink for Problem 21.2.2.31: Generic volume using shells">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 21.2.2.33.b"><a tabindex="-1" href="#exer-GenShells-4" title="Copy heading and permalink for Task 21.2.2.33.b" aria-label="Copy heading and permalink for Task 21.2.2.33.b">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Problem 21.2.2.33: Generic volume using shells"><a tabindex="-1" href="#exer-GenShells" title="Copy heading and permalink for Problem 21.2.2.33: Generic volume using shells" aria-label="Copy heading and permalink for Problem 21.2.2.33: Generic volume using shells">🔗</a></div>
 </article>
 <article class="exercise exercise-like" id="exer-VolTorus"><h4 class="heading">
-<span class="type">Problem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.33</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Volume of a torus.</span>
+<span class="type">Problem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.35</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Volume of a torus.</span>
 </h4>
 <div class="para" id="exer-VolTorus-2-1"> Consider a circle of radius <span class="process-math">\(b\text{,}\)</span> whose center revolves around a line distance <span class="process-math">\(a\gt b\)</span> away. The “donut” formed is actually called a torus. Consider the following torus generated by revolving the circle <span class="process-math">\(x^2+y^2=b^2\)</span> about the line <span class="process-math">\(x=-a\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exer-VolTorus-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div> 
 <div class="para" id="exer-VolTorus-2-2">Show that the volume of this torus equals the area of the small circle times the circumference of the circle generated by revolving the center of this circle around the line. This was derived by <a class="external" href="https://mathshistory.st-andrews.ac.uk/Biographies/Kepler/" target="_blank">Johannes Kepler</a> (1571–1630) and is a special case of a theorem by <a class="external" href="https://mathshistory.st-andrews.ac.uk/Biographies/Pappus/" target="_blank">Pappus of Alexandria</a> (290–350 AD).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exer-VolTorus-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div> 
 <figure class="figure figure-like" id="VolTorus"><div class="image-box" style="width: 87%; margin-left: 6.5%; margin-right: 6.5%;"><img src="external/IC/VolTorus.png" class="contained" alt="A torus around the y axis."></div>
-<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.34<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 21.2.2.34"><a tabindex="-1" href="#VolTorus" title="Copy heading and permalink for Figure 21.2.2.34" aria-label="Copy heading and permalink for Figure 21.2.2.34">🔗</a></div></figcaption>
-</figure><div class="autopermalink" aria-hidden="true" data-description="Problem 21.2.2.33: Volume of a torus"><a tabindex="-1" href="#exer-VolTorus" title="Copy heading and permalink for Problem 21.2.2.33: Volume of a torus" aria-label="Copy heading and permalink for Problem 21.2.2.33: Volume of a torus">🔗</a></div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.36<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 21.2.2.36"><a tabindex="-1" href="#VolTorus" title="Copy heading and permalink for Figure 21.2.2.36" aria-label="Copy heading and permalink for Figure 21.2.2.36">🔗</a></div></figcaption>
+</figure><div class="autopermalink" aria-hidden="true" data-description="Problem 21.2.2.35: Volume of a torus"><a tabindex="-1" href="#exer-VolTorus" title="Copy heading and permalink for Problem 21.2.2.35: Volume of a torus" aria-label="Copy heading and permalink for Problem 21.2.2.35: Volume of a torus">🔗</a></div>
 </article>
 <div class="para" id="sec-VolByShells-13">So a natural question arises, “Which should I use, washers or shells?” The answer is that you can use either one; sometimes it is more convenient to use one over the other, other times it really doesn’t matter. The real question you need to ask in a particular problem is, “Is it better to put things all in terms of <span class="process-math">\(x\)</span> or in terms of <span class="process-math">\(y\text{.}\)</span>” This will determine if you want to use a vertical rectangle (of width <span class="process-math">\(\dx{x}\)</span>) or a horizontal rectangle (of width <span class="process-math">\(\dx{y}\)</span>). This will determine whether washers or shells are more appropriate.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-VolByShells-13" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <article class="example example-like" id="example-WashersOrShells"><h4 class="heading">
-<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.35</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Shell vs. Washers.</span>
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.37</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Shell vs. Washers.</span>
 </h4>
 <div class="para" id="example-WashersOrShells-2"> Consider the following region bounded by <span class="process-math">\(y=\sqrt{1-x}\text{,}\)</span> <span class="process-math">\(y=x\text{,}\)</span> <span class="process-math">\(y=0\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-WashersOrShells-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <figure class="figure figure-like" id="figure-ShellsVSWashers"><div class="image-box" style="width: 50%; margin-left: 25%; margin-right: 25%;"><img src="external/IC/ShellsVSWashers.png" class="contained" alt="Graph of y=square root of 1-x and y=x."></div>
-<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.36<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 21.2.2.36"><a tabindex="-1" href="#figure-ShellsVSWashers" title="Copy heading and permalink for Figure 21.2.2.36" aria-label="Copy heading and permalink for Figure 21.2.2.36">🔗</a></div></figcaption>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.38<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><div class="autopermalink" aria-hidden="true" data-description="Figure 21.2.2.38"><a tabindex="-1" href="#figure-ShellsVSWashers" title="Copy heading and permalink for Figure 21.2.2.38" aria-label="Copy heading and permalink for Figure 21.2.2.38">🔗</a></div></figcaption>
 </figure>
 <div class="para" id="example-WashersOrShells-4">If we were to draw a vertical rectangle involving <span class="process-math">\(\dx{x}\text{,}\)</span> then any integral would, of necessity, need to be divided into two separate integrals to compute, since the <span class="process-math">\(y\)</span> coordinate of the upper point on the rectangle changes from one curve to the other. Utilizing, a horizontal rectangle would circumvent this problem.  However, we would need to be prepared to put everything in terms of <span class="process-math">\(y\)</span> instead of <span class="process-math">\(x\text{.}\)</span> Luckily, these two equations don’t look that bad with regard to this. We would still need to find the point of intersection, but that would have been the case with a vertical rectangle as well.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-WashersOrShells-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Example 21.2.2.35: Shell vs. Washers"><a tabindex="-1" href="#example-WashersOrShells" title="Copy heading and permalink for Example 21.2.2.35: Shell vs. Washers" aria-label="Copy heading and permalink for Example 21.2.2.35: Shell vs. Washers">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 21.2.2.37: Shell vs. Washers"><a tabindex="-1" href="#example-WashersOrShells" title="Copy heading and permalink for Example 21.2.2.37: Shell vs. Washers" aria-label="Copy heading and permalink for Example 21.2.2.37: Shell vs. Washers">🔗</a></div>
 </article>
 <article class="exercise exercise-like" id="exer-ShellsVSWashers"><h4 class="heading">
-<span class="type">Problem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.37</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+<span class="type">Problem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">21.2.2.39</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
 </h4>
 <div class="introduction" id="exer-ShellsVSWashers-1">
 <div class="para" id="exer-ShellsVSWashers-1-1"> Find the volumes of the solids generated by revolving horizontal rectangles about:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exer-ShellsVSWashers-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
@@ -1836,13 +1913,13 @@ x_2^2-x_1^2\right) \dx{y}\\
 <article class="task exercise-like" id="exer-ShellsVSWashers-2"><h5 class="heading"><span class="codenumber">(a)</span></h5>
 <div class="para" id="exer-ShellsVSWashers-2-1-1">The <span class="process-math">\(x\)</span>-axis.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exer-ShellsVSWashers-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Task 21.2.2.37.a"><a tabindex="-1" href="#exer-ShellsVSWashers-2" title="Copy heading and permalink for Task 21.2.2.37.a" aria-label="Copy heading and permalink for Task 21.2.2.37.a">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 21.2.2.39.a"><a tabindex="-1" href="#exer-ShellsVSWashers-2" title="Copy heading and permalink for Task 21.2.2.39.a" aria-label="Copy heading and permalink for Task 21.2.2.39.a">🔗</a></div>
 </article>
 <article class="task exercise-like" id="exer-ShellsVSWashers-3"><h5 class="heading"><span class="codenumber">(b)</span></h5>
 <div class="para" id="exer-ShellsVSWashers-3-1-1">The <span class="process-math">\(y\)</span>-axis.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exer-ShellsVSWashers-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Task 21.2.2.37.b"><a tabindex="-1" href="#exer-ShellsVSWashers-3" title="Copy heading and permalink for Task 21.2.2.37.b" aria-label="Copy heading and permalink for Task 21.2.2.37.b">🔗</a></div>
-</article><div class="autopermalink" aria-hidden="true" data-description="Problem 21.2.2.37"><a tabindex="-1" href="#exer-ShellsVSWashers" title="Copy heading and permalink for Problem 21.2.2.37" aria-label="Copy heading and permalink for Problem 21.2.2.37">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Task 21.2.2.39.b"><a tabindex="-1" href="#exer-ShellsVSWashers-3" title="Copy heading and permalink for Task 21.2.2.39.b" aria-label="Copy heading and permalink for Task 21.2.2.39.b">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Problem 21.2.2.39"><a tabindex="-1" href="#exer-ShellsVSWashers" title="Copy heading and permalink for Problem 21.2.2.39" aria-label="Copy heading and permalink for Problem 21.2.2.39">🔗</a></div>
 </article>
 <details id="sec-VolByShells-16" class="aside aside-like born-hidden-knowl"><summary class="knowl__link"><h4 class="heading">
 <span class="type">Aside<span class="colon heading-divison-mark heading-divison-mark__colon">:</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Note to self.</span>
